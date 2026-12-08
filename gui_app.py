@@ -771,9 +771,23 @@ class TeyvatRPGApp:
             return
         for w in stage.winfo_children():
             w.destroy()
-        if self.current_center_tab not in ("chat", "paimon", "companion") or not self.state:
+        if self.current_center_tab not in ("chat", "paimon", "companion", "battle") or not self.state:
             return
-        if self.current_center_tab == "companion":
+        if self.current_center_tab == "battle":
+            if self.battle_session is None:
+                return
+            enemy = self.battle_session.enemy
+            is_b = self.battle_session.is_boss
+            npc_id = enemy["id"]
+            npc_name = enemy["name"].split("・")[0]
+            npc_title = f"HP {self.battle_session.enemy_hp}/{enemy['hp']}｜{enemy.get('element', '物理')}元素"
+            badge_txt = f"👑 魔王 #{enemy.get('order', '')}" if is_b else "⚔️ 交戰強敵"
+            img = SPRITE_CACHE.get_enemy_artwork(npc_id, target_size=215)
+            card_border = BTN_DANGER if is_b else TEXT_SKY
+            badge_bg = BTN_DANGER if is_b else BTN_PRIMARY
+            badge_fg = "#FFFFFF"
+            sub_fg = "#FCA5A5" if is_b else TEXT_SKY
+        elif self.current_center_tab == "companion":
             cid = getattr(self, "_companion_chat_char_id", None)
             if not cid or cid not in self.state.owned_characters:
                 cid = self.state.active_party[0] if self.state.active_party else self.state.owned_characters[0]
@@ -786,12 +800,20 @@ class TeyvatRPGApp:
             npc_title = f"好感度 {aff}/{COMPANION_BOND_THRESHOLD}｜{'✨ 羈絆 ATK +10' if unlocked_bond else '聊天提升好感'}"
             badge_txt = "💖 夥伴互動"
             img = SPRITE_CACHE.get_full_body_sprite(cid, weapon_type=ch["weapon_type"], rarity=int(ch.get("rarity", 5)), zoom=2)
+            card_border = "#F472B6"
+            badge_bg = "#DB2777"
+            badge_fg = "#FFFFFF"
+            sub_fg = "#F9A8D4"
         elif self.current_center_tab == "paimon":
             npc_id = "paimon"
             npc_name = "派蒙"
             npc_title = "提瓦特最強隨行嚮導"
             badge_txt = "✨ 隨行嚮導"
             img = SPRITE_CACHE.get_npc_portrait(npc_id, target_size=215)
+            card_border = BORDER_GOLD
+            badge_bg = BTN_GOLD
+            badge_fg = "#0B1120"
+            sub_fg = TEXT_TEAL
         else:
             reg = self.db.region_by_id[self.state.current_region_id]
             npc = reg["chat_npc"]
@@ -800,10 +822,14 @@ class TeyvatRPGApp:
             npc_title = npc["title"]
             badge_txt = "💬 正在對話"
             img = SPRITE_CACHE.get_npc_portrait(npc_id, target_size=215)
+            card_border = BORDER_GOLD
+            badge_bg = BTN_GOLD
+            badge_fg = "#0B1120"
+            sub_fg = TEXT_TEAL
 
         card = tk.Frame(
             stage, bg=BG_CARD,
-            highlightbackground="#F472B6" if self.current_center_tab == "companion" else BORDER_GOLD,
+            highlightbackground=card_border,
             highlightthickness=2,
             padx=8, pady=8,
         )
@@ -814,8 +840,7 @@ class TeyvatRPGApp:
         tk.Label(
             hdr_row, text=badge_txt,
             font=("Microsoft JhengHei UI", 8, "bold"),
-            fg="#FFFFFF" if self.current_center_tab == "companion" else "#0B1120",
-            bg="#DB2777" if self.current_center_tab == "companion" else BTN_GOLD,
+            fg=badge_fg, bg=badge_bg,
             padx=6, pady=1,
         ).pack(side=tk.LEFT)
         tk.Label(
@@ -835,7 +860,7 @@ class TeyvatRPGApp:
 
         tk.Label(
             card, text=f"「{npc_title}」",
-            font=FONT_SMALL, fg="#F9A8D4" if self.current_center_tab == "companion" else TEXT_TEAL,
+            font=FONT_SMALL, fg=sub_fg,
             bg=BG_CARD, wraplength=255, justify=tk.CENTER,
         ).pack(pady=(2, 0))
 
