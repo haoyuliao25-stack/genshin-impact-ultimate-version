@@ -678,59 +678,167 @@ def draw_burst_cutscene_frame(
     weapon_type: str,
     weapon_rarity: int,
     frame_idx: int,
-    total_frames: int = 22,
+    total_frames: int = 36,
 ) -> None:
-    """繪製《原神》風格元素爆發（大招）短暫動畫影格（中央與橫幅皆以原神元素符號呈現）。"""
+    """繪製流暢 30fps《原神》風格元素爆發過場動畫（三次緩動滑入、七元素專屬動態特效、切入橫幅與終結衝擊波）。"""
     canvas.delete("all")
-    w = max(560, int(canvas.cget("width")))
-    h = max(240, int(canvas.cget("height")))
+    w = max(620, int(canvas.cget("width")))
+    h = max(260, int(canvas.cget("height")))
     elem = char_data.get("element", "風")
     pal = ELEMENT_PALETTES.get(elem, ELEMENT_PALETTES["風"])
     burst = char_data.get("burst", {"name": "元素爆發", "quote": "「元素共鳴！」"})
     t = frame_idx / max(1, total_frames - 1)
 
-    # 1. 元素暗化舞台背景 + 速度線
-    canvas.create_rectangle(0, 0, w, h, fill=pal["dark"], outline="#FBBF24", width=2)
-    for idx in range(14):
-        ly = (idx * 23 + frame_idx * 17) % h
-        lx0 = (idx * 71 - frame_idx * 45) % w
-        canvas.create_line(lx0, ly, lx0 + 130, ly - 18, fill=pal["main"], width=2)
+    # 三次緩動函式（絲滑不僵硬）
+    def _ease_out(p: float) -> float:
+        p = max(0.0, min(1.0, p))
+        return 1.0 - (1.0 - p) ** 3
 
-    # 2. 中央擴張元素神之眼圓環與巨型元素紋章
-    ring_r = int(28 + 110 * min(1.0, t * 1.3))
-    cx, cy = w * 0.34, h * 0.50
-    canvas.create_oval(cx - ring_r, cy - ring_r, cx + ring_r, cy + ring_r, outline=pal["glow"], width=3, dash=(6, 4))
-    canvas.create_oval(cx - ring_r * 0.65, cy - ring_r * 0.65, cx + ring_r * 0.65, cy + ring_r * 0.65, fill=pal["mid"], outline="#FFF8E1", width=2, stipple="gray25")
-    draw_element_symbol(canvas, cx, cy, elem, radius=max(22, ring_r * 0.42), with_badge=False, symbol_color=pal["light"])
+    # 1. 多層元素暗夜漸層底幕＋電影上下黑邊（Letterbox）
+    bands = 8
+    for bi in range(bands):
+        bt = bi / max(1, bands - 1)
+        col = _blend_hex(pal["dark"], pal["mid"], 0.55 * math.sin(bt * math.pi))
+        y0 = int(h * bi / bands)
+        y1 = int(h * (bi + 1) / bands) + 1
+        canvas.create_rectangle(0, y0, w, y1, fill=col, outline="")
 
-    # 3. 角色全身像素大圖從左側高速滑入定位
-    slide_progress = min(1.0, frame_idx / 6.0)
-    hero_x = -40 + (cx + 40) * slide_progress
+    # 2. 高速斜向動漫速度線（依影格連續無縫流動）
+    for idx in range(18):
+        speed = 38 + (idx % 4) * 16
+        ly = (idx * 19 + frame_idx * 7) % h
+        lx0 = ((idx * 97 - frame_idx * speed) % (w + 220)) - 140
+        l_len = 110 + (idx % 3) * 55
+        l_col = pal["glow"] if idx % 3 == 0 else pal["main"]
+        canvas.create_line(lx0, ly, lx0 + l_len, ly - 16, fill=l_col, width=2.4 if idx % 4 == 0 else 1.3)
+
+    # 3. 左側角色舞台：旋轉神之眼魔法陣＋七元素專屬動態 VFX
+    cx, cy = w * 0.29, h * 0.50
+    enter_p = _ease_out(min(1.0, t / 0.28))
+    ring_r = int(26 + 98 * enter_p + 6 * math.sin(frame_idx * 0.45))
+
+    # 外層旋轉光環與內層柔光核心
+    canvas.create_oval(
+        cx - ring_r, cy - ring_r, cx + ring_r, cy + ring_r,
+        outline=pal["glow"], width=3, dash=(10, 5),
+    )
+    canvas.create_oval(
+        cx - ring_r * 0.74, cy - ring_r * 0.74, cx + ring_r * 0.74, cy + ring_r * 0.74,
+        fill=pal["mid"], outline="#FFFBEB", width=1.8, stipple="gray25",
+    )
+    # 環繞旋轉星點
+    for k in range(6):
+        ang = math.radians(k * 60 + frame_idx * 11)
+        px = cx + (ring_r + 6) * math.cos(ang)
+        py = cy + (ring_r + 6) * math.sin(ang)
+        draw_primogem_star(canvas, px, py, 5.5, "#FFFFFF", pal["glow"])
+
+    draw_element_symbol(canvas, cx, cy, elem, radius=max(24, ring_r * 0.45), with_badge=False, symbol_color=pal["light"])
+
+    # 七元素專屬動態粒子特效
+    if elem == "火":
+        for i in range(14):
+            fx = cx - 90 + (i * 29 + frame_idx * 5) % 210
+            fy = h - ((frame_idx * 14 + i * 31) % (h + 30))
+            fr = 4 + (i % 3) * 2
+            canvas.create_oval(fx - fr, fy - fr * 1.4, fx + fr, fy + fr, fill="#FF7043" if i % 2 == 0 else "#FDE047", outline="")
+    elif elem == "水":
+        for i in range(12):
+            bx = cx - 80 + (i * 37) % 190 + 10 * math.sin(frame_idx * 0.3 + i)
+            by = h - ((frame_idx * 10 + i * 27) % h)
+            br = 4 + (i % 4) * 2
+            canvas.create_oval(bx - br, by - br, bx + br, by + br, outline="#E0F2FE", fill=pal["glow"], width=1.5, stipple="gray25")
+    elif elem == "雷":
+        for i in range(4):
+            if (frame_idx + i) % 2 == 0:
+                bx0 = w * (0.12 + i * 0.24)
+                pts = [bx0, 12]
+                cur_x, cur_y = bx0, 12.0
+                for seg in range(5):
+                    cur_x += (((frame_idx * 13 + i * 7 + seg * 19) % 3) - 1) * 24
+                    cur_y += h / 5.5
+                    pts.extend([cur_x, cur_y])
+                canvas.create_line(*pts, fill="#E9D5FF", width=3.2)
+                canvas.create_line(*pts, fill="#FFFFFF", width=1.4)
+    elif elem == "風":
+        for k in range(5):
+            a0 = (frame_idx * 18 + k * 72) % 360
+            ar = ring_r * (0.65 + k * 0.14)
+            canvas.create_arc(cx - ar, cy - ar * 0.6, cx + ar, cy + ar * 0.6, start=a0, extent=55, style=tk.ARC, outline="#A7F3D0", width=2.5)
+    elif elem == "冰":
+        for k in range(8):
+            ang = math.radians(k * 45 - frame_idx * 7)
+            dist = 45 + 65 * enter_p
+            sx = cx + dist * math.cos(ang)
+            sy = cy + dist * math.sin(ang)
+            canvas.create_polygon(sx, sy - 9, sx + 5, sy, sx, sy + 9, sx - 5, sy, fill="#E0F2FE", outline="#38BDF8", width=1)
+    elif elem == "岩":
+        for i in range(4):
+            rise = _ease_out(max(0.0, min(1.0, (t - i * 0.06) / 0.35)))
+            px = cx - 95 + i * 62
+            ph = int(75 * rise)
+            if ph > 4:
+                canvas.create_polygon(px - 10, h, px - 7, h - ph, px, h - ph - 12, px + 7, h - ph, px + 10, h, fill="#B45309", outline="#FDE047", width=1.5)
+    else:  # 草 / 物理
+        for k in range(10):
+            ang = math.radians(k * 36 + frame_idx * 9)
+            dist = 38 + 70 * enter_p
+            lx = cx + dist * math.cos(ang)
+            ly = cy + dist * math.sin(ang)
+            canvas.create_oval(lx - 6, ly - 3, lx + 6, ly + 3, fill="#86EFAC", outline="#FEF08A", width=1)
+
+    # 4. 角色全身像素大立繪（絲滑三次緩動滑入＋微浮動呼吸感）
+    hero_x = -60 + (cx + 60) * enter_p
+    hero_y = cy + 4.0 * math.sin(frame_idx * 0.35)
     hero_img = SPRITE_CACHE.get_full_body_sprite(
         char_data.get("id", "traveler"),
         weapon_type=weapon_type,
         rarity=weapon_rarity,
         zoom=2,
     )
-    canvas.create_image(hero_x, cy, image=hero_img)
+    canvas.create_image(hero_x, hero_y, image=hero_img)
 
-    # 4. 右側大招招式金色書法橫幅 + 元素符號徽章 + 台詞
-    bx = w * 0.68
-    canvas.create_polygon(bx - 160, cy - 45, bx + 160, cy - 55, bx + 145, cy + 45, bx - 175, cy + 55, fill="#090D16", outline="#FBBF24", width=2)
-    draw_element_symbol(canvas, bx - 84, cy - 22, elem, radius=10, with_badge=True)
-    canvas.create_text(bx + 8, cy - 22, text="✦ 元素爆發・終極奧義 ✦", fill=pal["light"], font=("Microsoft JhengHei UI", 10, "bold"))
-    canvas.create_text(bx, cy + 5, text=burst["name"], fill="#FDE047", font=("Microsoft JhengHei UI", 16, "bold"))
-    canvas.create_text(bx, cy + 31, text=burst.get("quote", ""), fill="#F8FAFC", font=("Microsoft JhengHei UI", 10, "italic"))
+    # 5. 右側動漫斜切金框招式橫幅（由右側同步緩動切入）
+    banner_p = _ease_out(min(1.0, max(0.0, (t - 0.08) / 0.28)))
+    bx = w * 1.25 - (w * 0.57) * banner_p
+    canvas.create_polygon(
+        bx - 185, cy - 52, bx + 185, cy - 62, bx + 168, cy + 52, bx - 202, cy + 62,
+        fill="#080D1A", outline="#FBBF24", width=2.5,
+    )
+    canvas.create_polygon(
+        bx - 180, cy - 46, bx + 180, cy - 55, bx + 176, cy - 39, bx - 184, cy - 30,
+        fill=pal["main"], outline="", stipple="gray50",
+    )
+    draw_element_symbol(canvas, bx - 112, cy - 26, elem, radius=11, with_badge=True)
+    canvas.create_text(bx + 12, cy - 26, text="✦ 元素爆發・終極奧義 ✦", fill="#FEF08A", font=("Microsoft JhengHei UI", 10, "bold"))
+    canvas.create_text(bx, cy + 6, text=burst["name"], fill="#FFFFFF", font=("Microsoft JhengHei UI", 17, "bold"))
+    canvas.create_text(bx, cy + 36, text=burst.get("quote", ""), fill=pal["light"], font=("Microsoft JhengHei UI", 10, "italic"))
 
-    # 5. 後半段元素爆炸閃光與星芒衝擊波（t >= 0.55）
-    if t >= 0.55:
-        imp_r = int((t - 0.55) / 0.45 * 140)
-        canvas.create_oval(w * 0.72 - imp_r, cy - imp_r, w * 0.72 + imp_r, cy + imp_r, outline="#FFFFFF", width=4)
-        for ang_deg in range(0, 360, 45):
-            rad = math.radians(ang_deg + frame_idx * 10)
-            sx = w * 0.72 + imp_r * 0.75 * math.cos(rad)
-            sy = cy + imp_r * 0.75 * math.sin(rad)
-            draw_primogem_star(canvas, sx, sy, 8, pal["light"], "#FFFFFF")
+    # 6. 高潮終結斬擊光束＋擴張衝擊波＋瞬白閃光（t >= 0.60）
+    if t >= 0.60:
+        imp_t = _ease_out((t - 0.60) / 0.40)
+        imp_x = w * 0.68
+        imp_r = int(20 + 185 * imp_t)
+        canvas.create_oval(imp_x - imp_r, cy - imp_r, imp_x + imp_r, cy + imp_r, outline="#FFFFFF", width=max(1.5, 5.5 * (1.0 - imp_t)))
+        canvas.create_oval(imp_x - imp_r * 0.72, cy - imp_r * 0.72, imp_x + imp_r * 0.72, cy + imp_r * 0.72, outline=pal["glow"], width=3)
+        # 斜向能量斬擊光帶
+        slash_w = max(2, int(22 * (1.0 - imp_t)))
+        canvas.create_line(w * 0.15, h * 0.85, w * 0.92, h * 0.12, fill="#FFFFFF", width=slash_w, capstyle=tk.ROUND)
+        canvas.create_line(w * 0.15, h * 0.85, w * 0.92, h * 0.12, fill=pal["glow"], width=max(1, slash_w // 2), capstyle=tk.ROUND)
+        for ang_deg in range(0, 360, 36):
+            rad = math.radians(ang_deg + frame_idx * 12)
+            sx = imp_x + imp_r * 0.82 * math.cos(rad)
+            sy = cy + imp_r * 0.82 * math.sin(rad)
+            draw_primogem_star(canvas, sx, sy, max(4.0, 10.0 * (1.0 - imp_t * 0.5)), "#FFFFFF", pal["light"])
+        # 瞬間高能白光（第 1~2 影格）
+        if 0.60 <= t <= 0.68:
+            canvas.create_rectangle(0, 0, w, h, fill="#FFFFFF", outline="", stipple="gray25")
+
+    # 電影上下金邊框
+    canvas.create_rectangle(0, 0, w, 10, fill="#050810", outline="")
+    canvas.create_rectangle(0, h - 10, w, h, fill="#050810", outline="")
+    canvas.create_line(0, 10, w, 10, fill="#FBBF24", width=2)
+    canvas.create_line(0, h - 10, w, h - 10, fill="#FBBF24", width=2)
 
 
 def draw_enemy_portrait(

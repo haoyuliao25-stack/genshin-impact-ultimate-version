@@ -1,8 +1,9 @@
 {
   "version": 2,
-  "saved_at": "2026-12-08T01:24:33",
+  "saved_at": "2026-12-08T20:01:17",
   "player_name": "howard",
   "coins": 44,
+  "infinite_coins": false,
   "owned_characters": [
     "traveler",
     "neuvillette",
@@ -11,8 +12,8 @@
     "navia"
   ],
   "active_party": [
-    "neuvillette",
-    "venti"
+    "mona",
+    "navia"
   ],
   "weapon_inventory": {
     "wp_13d8ffda": {
@@ -105,10 +106,11 @@
   "current_region_id": "mondstadt_windrise",
   "region_positions": {
     "mondstadt_windrise": [
-      0.6720000000000004,
-      0.38399999999999984
+      0.5440000000000003,
+      0.6779999999999999
     ]
   },
+  "character_vitals": {},
   "defeated_boss_ids": [],
   "npc_reward_counts": {},
   "memory_digest": {
@@ -118,8 +120,8 @@
     "digest_summary": "旅人「howard」剛領取新手大禮包踏上蒙德風起地，一切故事才正要開始。"
   },
   "battle_narratives": [],
-  "final_review": "",
-  "ending_status": "冒險進行中",
+  "final_review": "提瓦特冒險回顧報（Enjoyable Review）\n\n頭條：Howard 中場休整，提瓦特風雲先歇一拍\n結局評語：休整歸隱\n\nHoward 帶著旅行者、那維萊特、溫迪、莫娜、娜維婭五人跨入蒙德風起地，莫娜與娜維婭作為出戰核心，卻因武器未裝、聖遺物也未成套，畫面像剛開機就要炸裂卻卡在點火鍵。數據上，28 抽卡換來 184 金幣，花費 140，淨利 44，手氣介於水波與火花之间，笑點多於成就感。\n\nNPC 印象：路人甲嘟囔「新手禮包剛領，卻先學會取捨與等待。」路人乙笑道「娜維婭的岩盾還在腦內成形，裝備欄像等裝貨的倉庫。」\n\n魔王對決名場面：尚無史詩戰報，但心中的大魔王是運氣與自信的拉鋸。Howard 以「休整」為武器，贏下內心的對決，暫時止戰。\n\n展望：待裝備落地、聖遺物成套，莫娜法器與娜維婭岩盾再度合璧，下一幕再啟程。\n\n四行吟遊詩人押韻結尾詩\n提瓦特風起，休整歸隱是此刻最安心的安\n莫娜與娜維婭並肩，笑談尚未裝備的長安\n抽卡手氣雖平淡，金幣留在口袋裡的安\n待新日再出征，夢與勇氣常相伴安",
+  "ending_status": "howard 主動休整・提瓦特中場回顧",
   "stats": {
     "normal_wins": 2,
     "boss_wins": 0,
@@ -128,6 +130,51 @@
     "artifacts_sold": 0,
     "coins_earned": 184,
     "coins_spent": 140
+  },
+  "character_affection": {
+    "neuvillette": 25,
+    "venti": 50,
+    "navia": 25
+  },
+  "character_chat_history": {
+    "neuvillette": [
+      {
+        "role": "user",
+        "text": "可以聊聊你的過去與夢想嗎？"
+      },
+      {
+        "role": "assistant",
+        "text": "旅人Howard，潮水早已訴說我的過去：自水之龍王再生，百年坐於楓丹審判高座，冷眼裁斷狂瀾。如今在蒙德，我的夢想是讓法律如潮水普照萬物，讓惡與不公永不得逞，讓眾生獲得真正的平等。"
+      }
+    ],
+    "venti": [
+      {
+        "role": "user",
+        "text": "等一下要一起挑戰強敵喔！"
+      },
+      {
+        "role": "assistant",
+        "text": "Howard，風正在替我們指路，別被敵氣嚇到。讓箭與歌併用，讓我的心也像塞西莉亞花般安然。戰鬥結束後，請你喝蘋果酒，我再為你寫首屬於你的詩。準備好了嗎？"
+      },
+      {
+        "role": "user",
+        "text": "你要做我男友嗎"
+      },
+      {
+        "role": "assistant",
+        "text": "Howard，若你想要，我當然願意成為你男友。風會在你身邊吹拂，陪你走過每個風起處。戰鬥結束後，蘋果酒等你，我也會寫首屬於你的詩。"
+      }
+    ],
+    "navia": [
+      {
+        "role": "user",
+        "text": "我是你的狗"
+      },
+      {
+        "role": "assistant",
+        "text": "哈，Howard，別自稱狗狗啦！你若是我這段旅途的友伴，我就分你一顆剛出爐的杏仁馬卡龍，打打氣。等會兒再讓我的禮炮華麗登場——開火！"
+      }
+    ]
   },
   "play_log": [
     "[01:20:40] 「howard」開啟冒險：獲得初始角色「旅行者」、4 把基礎一星武器與新手禮包 100 金幣！",
@@ -148,7 +195,9 @@
     "[01:21:41] 「溫迪」裝備了武器「彈弓」（ATK +15）。",
     "[01:21:42] 「溫迪」裝備了武器「絕弦」（ATK +24）。",
     "[01:23:06] 擊敗一般怪物「丘丘岩盔王・遊蕩個體」，獲得 20 金幣與 2 件聖遺物（絕緣之旗印・死之羽、黃金劇團・時之沙）。",
-    "[01:23:58] 擊敗一般怪物「丘丘岩盔王・遊蕩個體」，獲得 20 金幣與 2 件聖遺物（角鬥士的終幕禮・理之冠、絕緣之旗印・空之杯）。"
+    "[01:23:58] 擊敗一般怪物「丘丘岩盔王・遊蕩個體」，獲得 20 金幣與 2 件聖遺物（角鬥士的終幕禮・理之冠、絕緣之旗印・空之杯）。",
+    "[19:57:26] 讀取存檔成功，歡迎「howard」回到提瓦特！",
+    "[20:00:05] 更新出戰隊伍為：莫娜、娜維婭"
   ],
   "llm_task_logs": [
     {
@@ -222,8 +271,68 @@
       "error": "",
       "input_preview": "那維萊特 (MP=65) | 輸入=爆發",
       "output_text": "intended=burst -> executed=skill (元素戰技・潮水啊，我已歸來) | 玩家輸入為爆發，最像大招/終極技"
+    },
+    {
+      "timestamp": "2026-12-08T19:58:10",
+      "task_id": "companion_bond_chat",
+      "task_name": "夥伴好感互動: 那維萊特 (好感 25/100)",
+      "model": "gpt-5-nano",
+      "mode": "openai_api",
+      "prompt_tokens": 331,
+      "completion_tokens": 1696,
+      "error": "",
+      "input_preview": "那維萊特 | 好感=25 | 訊息=可以聊聊你的過去與夢想嗎？",
+      "output_text": "旅人Howard，潮水早已訴說我的過去：自水之龍王再生，百年坐於楓丹審判高座，冷眼裁斷狂瀾。如今在蒙德，我的夢想是讓法律如潮水普照萬物，讓惡與不公永不得逞，讓眾生獲得真正的平等。"
+    },
+    {
+      "timestamp": "2026-12-08T19:58:37",
+      "task_id": "companion_bond_chat",
+      "task_name": "夥伴好感互動: 溫迪 (好感 25/100)",
+      "model": "gpt-5-nano",
+      "mode": "openai_api",
+      "prompt_tokens": 315,
+      "completion_tokens": 2256,
+      "error": "",
+      "input_preview": "溫迪 | 好感=25 | 訊息=等一下要一起挑戰強敵喔！",
+      "output_text": "Howard，風正在替我們指路，別被敵氣嚇到。讓箭與歌併用，讓我的心也像塞西莉亞花般安然。戰鬥結束後，請你喝蘋果酒，我再為你寫首屬於你的詩。準備好了嗎？"
+    },
+    {
+      "timestamp": "2026-12-08T19:59:09",
+      "task_id": "companion_bond_chat",
+      "task_name": "夥伴好感互動: 溫迪 (好感 50/100)",
+      "model": "gpt-5-nano",
+      "mode": "openai_api",
+      "prompt_tokens": 381,
+      "completion_tokens": 2633,
+      "error": "",
+      "input_preview": "溫迪 | 好感=50 | 訊息=你要做我男友嗎",
+      "output_text": "Howard，若你想要，我當然願意成為你男友。風會在你身邊吹拂，陪你走過每個風起處。戰鬥結束後，蘋果酒等你，我也會寫首屬於你的詩。"
+    },
+    {
+      "timestamp": "2026-12-08T20:00:31",
+      "task_id": "companion_bond_chat",
+      "task_name": "夥伴好感互動: 娜維婭 (好感 25/100)",
+      "model": "gpt-5-nano",
+      "mode": "openai_api",
+      "prompt_tokens": 334,
+      "completion_tokens": 1863,
+      "error": "",
+      "input_preview": "娜維婭 | 好感=25 | 訊息=我是你的狗",
+      "output_text": "哈，Howard，別自稱狗狗啦！你若是我這段旅途的友伴，我就分你一顆剛出爐的杏仁馬卡龍，打打氣。等會兒再讓我的禮炮華麗登場——開火！"
+    },
+    {
+      "timestamp": "2026-12-08T20:01:17",
+      "task_id": "task_4_adventure_review",
+      "task_name": "Task 4: 冒險結算與吟遊詩人史詩回顧生成器 (消化 Task 2 + 3 + 狀態)",
+      "model": "gpt-5-nano",
+      "mode": "openai_api",
+      "prompt_tokens": 690,
+      "completion_tokens": 6587,
+      "error": "",
+      "input_preview": "Ending=howard 主動休整・提瓦特中場回顧 | Bosses=0/4",
+      "output_text": "提瓦特冒險回顧報（Enjoyable Review）\n\n頭條：Howard 中場休整，提瓦特風雲先歇一拍\n結局評語：休整歸隱\n\nHoward 帶著旅行者、那維萊特、溫迪、莫娜、娜維婭五人跨入蒙德風起地，莫娜與娜維婭作為出戰核心，卻因武器未裝、聖遺物也未成套，畫面像剛開機就要炸裂卻卡在點火鍵。數據上，28 抽卡換來 184 金幣，花費 140，淨利 44，手氣介於水波與火花之间，笑點多於成就感。\n\nNPC 印象：路人甲嘟囔「新手禮包剛領，卻先學會取捨與等待。」路人乙笑道「娜維婭的岩盾還在腦內成形，裝備欄像等裝貨的倉庫。」\n\n魔王對決名場面：尚無史詩戰報，但心中的大魔王是運氣與自信的拉鋸。Howard 以「休整」為武器，贏下內心的對決，暫時止戰。\n\n展望：待裝備落地、聖遺物成套，莫娜法器與娜維婭岩盾再度合璧，下一幕再啟程。\n\n四行吟遊詩人押韻結尾詩\n提瓦特風起，休整歸隱是此刻最安心的安\n莫娜與娜維婭並肩，笑談尚未裝備的長安\n抽卡手氣雖平淡，金幣留在口袋裡的安\n待新日再出征，夢與勇氣常相伴安"
     }
   ],
-  "llm_prompt_tokens": 2885,
-  "llm_completion_tokens": 6478
+  "llm_prompt_tokens": 4936,
+  "llm_completion_tokens": 21513
 }

@@ -1,0 +1,397 @@
+{
+  "version": 2,
+  "saved_at": "2026-12-08T20:42:47",
+  "player_name": "Last",
+  "coins": 28,
+  "infinite_coins": false,
+  "owned_characters": [
+    "traveler",
+    "yelan",
+    "diona",
+    "cyno",
+    "yoimiya",
+    "ganyu"
+  ],
+  "active_party": [
+    "yelan",
+    "yoimiya"
+  ],
+  "weapon_inventory": {
+    "wp_0bb952f7": {
+      "uid": "wp_0bb952f7",
+      "weapon_id": "wp_sword_1"
+    },
+    "wp_18bdd751": {
+      "uid": "wp_18bdd751",
+      "weapon_id": "wp_catalyst_1"
+    },
+    "wp_0b546026": {
+      "uid": "wp_0b546026",
+      "weapon_id": "wp_bow_1"
+    },
+    "wp_ac2579e4": {
+      "uid": "wp_ac2579e4",
+      "weapon_id": "wp_polearm_1"
+    },
+    "wp_67e9f712": {
+      "uid": "wp_67e9f712",
+      "weapon_id": "wp_catalyst_4"
+    },
+    "wp_683c62e1": {
+      "uid": "wp_683c62e1",
+      "weapon_id": "wp_catalyst_4"
+    },
+    "wp_8b69ad52": {
+      "uid": "wp_8b69ad52",
+      "weapon_id": "wp_catalyst_3"
+    },
+    "wp_c6344e6e": {
+      "uid": "wp_c6344e6e",
+      "weapon_id": "wp_bow_4"
+    },
+    "wp_3212a607": {
+      "uid": "wp_3212a607",
+      "weapon_id": "wp_boss_1"
+    }
+  },
+  "discovered_weapon_ids": [
+    "wp_sword_1",
+    "wp_catalyst_1",
+    "wp_bow_1",
+    "wp_polearm_1",
+    "wp_catalyst_4",
+    "wp_catalyst_3",
+    "wp_bow_4",
+    "wp_boss_1"
+  ],
+  "equipped_weapons": {
+    "traveler": "wp_0bb952f7",
+    "yelan": "wp_c6344e6e",
+    "cyno": "wp_ac2579e4",
+    "yoimiya": "wp_0b546026"
+  },
+  "artifact_inventory": {
+    "art_65c73854": {
+      "uid": "art_65c73854",
+      "set_id": "golden_troupe",
+      "set_name": "黃金劇團",
+      "slot": "時之沙",
+      "main_stat": "ATK",
+      "main_label": "基礎攻擊力",
+      "value": 16,
+      "sell_price": 2
+    },
+    "art_06bf3762": {
+      "uid": "art_06bf3762",
+      "set_id": "crimson_witch",
+      "set_name": "熾烈的炎之魔女",
+      "slot": "死之羽",
+      "main_stat": "HP",
+      "main_label": "生命值上限",
+      "value": 86,
+      "sell_price": 2
+    },
+    "art_d8fecd05": {
+      "uid": "art_d8fecd05",
+      "set_id": "emblem",
+      "set_name": "絕緣之旗印",
+      "slot": "生之花",
+      "main_stat": "HP",
+      "main_label": "生命值上限",
+      "value": 77,
+      "sell_price": 2
+    },
+    "art_b2ebb1e1": {
+      "uid": "art_b2ebb1e1",
+      "set_id": "gladiator",
+      "set_name": "角鬥士的終幕禮",
+      "slot": "空之杯",
+      "main_stat": "MAX_MP",
+      "main_label": "魔力上限",
+      "value": 33,
+      "sell_price": 2
+    }
+  },
+  "equipped_artifacts": {
+    "traveler": {},
+    "yelan": {
+      "時之沙": "art_65c73854",
+      "死之羽": "art_06bf3762",
+      "生之花": "art_d8fecd05",
+      "空之杯": "art_b2ebb1e1"
+    },
+    "diona": {},
+    "cyno": {},
+    "yoimiya": {},
+    "ganyu": {}
+  },
+  "current_region_id": "mondstadt_windrise",
+  "region_positions": {
+    "mondstadt_windrise": [
+      0.8280000000000005,
+      0.4999999999999997
+    ]
+  },
+  "character_vitals": {
+    "yelan": {
+      "hp": 200,
+      "mp": 49
+    },
+    "cyno": {
+      "hp": 122,
+      "mp": 37
+    }
+  },
+  "defeated_boss_ids": [
+    "boss_1"
+  ],
+  "npc_reward_counts": {},
+  "memory_digest": {
+    "npc_impressions": [],
+    "boss_hints": [],
+    "world_rumors": [
+      "夜蘭 與 賽諾 激戰「北風的王狼・安德留斯試煉」2 回合（累計 639 傷，觸發 感電），結局：勝利。"
+    ],
+    "digest_summary": "旅人已累積 0 筆 NPC 交情與 1 則戰果傳聞；下個威脅線索：下一位魔王為第 2 順位「若陀龍王・岩脈甦醒」，弱點：水 / 冰 / 草（多元素反應與高輸出突破岩殼）。"
+  },
+  "battle_narratives": [
+    "夜蘭 與 賽諾 激戰「北風的王狼・安德留斯試煉」2 回合（累計 639 傷，觸發 感電），結局：勝利。"
+  ],
+  "final_review": "",
+  "ending_status": "冒險進行中",
+  "stats": {
+    "normal_wins": 2,
+    "boss_wins": 1,
+    "total_gacha_pulls": 38,
+    "npc_chats": 0,
+    "artifacts_sold": 0,
+    "coins_earned": 218,
+    "coins_spent": 190
+  },
+  "character_affection": {
+    "yelan": 75
+  },
+  "character_chat_history": {
+    "yelan": [
+      {
+        "role": "user",
+        "text": "寶貝在幹嘛"
+      },
+      {
+        "role": "assistant",
+        "text": "「原來如此，Last。「獵物自己走進水絲裡的聲音，還真悅耳呢。站穩了，這一回合我可不會手軟。」如果在蒙德・風起地遇到強敵，隨時叫我上場就好。」"
+      },
+      {
+        "role": "user",
+        "text": "今天冒險辛苦了！"
+      },
+      {
+        "role": "assistant",
+        "text": "「「獵物自己走進水絲裡的聲音，還真悅耳呢。站穩了，這一回合我可不會手軟。」 對了，Last，剛才你提到的事我很在意呢，下次休整時再多跟我聊聊吧！」"
+      },
+      {
+        "role": "user",
+        "text": "你奶子好大"
+      },
+      {
+        "role": "assistant",
+        "text": "「「獵物自己走進水絲裡的聲音，還真悅耳呢。站穩了，這一回合我可不會手軟。」 對了，Last，剛才你提到的事我很在意呢，下次休整時再多跟我聊聊吧！」"
+      }
+    ]
+  },
+  "play_log": [
+    "[20:30:43] 「Last」開啟冒險：獲得初始角色「旅行者」、4 把基礎一星武器與新手禮包 100 金幣！",
+    "[20:31:03] 新角色「夜蘭」已自動編入 2 人出戰隊伍！",
+    "[20:31:03] 角色池 10 連祈願（花費 50 金幣）：抽中角色 ['夜蘭', '迪奧娜', '賽諾']，安慰獎 +14 金幣，退費 +0 金幣。",
+    "[20:31:14] 武器池 10 連祈願（花費 50 金幣）：抽中武器 ['流浪樂章']，安慰獎 +18 金幣。",
+    "[20:31:19] 武器池 1 連祈願（花費 5 金幣）：抽中武器 無，安慰獎 +2 金幣。",
+    "[20:31:21] 武器池 1 連祈願（花費 5 金幣）：抽中武器 無，安慰獎 +2 金幣。",
+    "[20:31:22] 武器池 1 連祈願（花費 5 金幣）：抽中武器 ['流浪樂章']，安慰獎 +0 金幣。",
+    "[20:31:24] 武器池 1 連祈願（花費 5 金幣）：抽中武器 ['討龍英傑譚']，安慰獎 +0 金幣。",
+    "[20:31:26] 武器池 1 連祈願（花費 5 金幣）：抽中武器 無，安慰獎 +2 金幣。",
+    "[20:31:28] 武器池 1 連祈願（花費 5 金幣）：抽中武器 無，安慰獎 +2 金幣。",
+    "[20:31:29] 武器池 1 連祈願（花費 5 金幣）：抽中武器 ['絕弦']，安慰獎 +0 金幣。",
+    "[20:31:32] 武器池 1 連祈願（花費 5 金幣）：抽中武器 無，安慰獎 +2 金幣。",
+    "[20:31:55] 「夜蘭」裝備了武器「絕弦」（ATK +26）。",
+    "[20:32:36] 更新出戰隊伍為：夜蘭、賽諾",
+    "[20:32:45] 「賽諾」裝備了武器「新手長槍」（ATK +8）。",
+    "[20:34:37] 擊敗一般怪物「丘丘岩盔王・遊蕩個體」，獲得 20 金幣與 2 件聖遺物（黃金劇團・時之沙、熾烈的炎之魔女・死之羽）。",
+    "[20:38:07] 擊敗一般怪物「丘丘岩盔王・遊蕩個體」，獲得 20 金幣與 2 件聖遺物（絕緣之旗印・生之花、角鬥士的終幕禮・空之杯）。",
+    "[20:39:38] 【魔王討伐成功】擊敗第 1 魔王「北風的王狼・安德留斯試煉」，獲得 +20 金幣與專屬傳說武器「蒼風終章・天空之刃」（ATK +44）！",
+    "[20:39:52] 角色池 10 連祈願（花費 50 金幣）：抽中角色 ['宵宮', '甘雨']，安慰獎 +16 金幣，退費 +0 金幣。",
+    "[20:40:36] 更新出戰隊伍為：夜蘭、宵宮",
+    "[20:40:48] 「宵宮」裝備了武器「獵弓」（ATK +8）。"
+  ],
+  "llm_task_logs": [
+    {
+      "timestamp": "2026-12-08T20:33:50",
+      "task_id": "combat_intent_classifier",
+      "task_name": "AI 戰鬥判招裁判: 自由攻擊語意匹配三招",
+      "model": "gpt-5-nano",
+      "mode": "offline_fallback",
+      "prompt_tokens": 466,
+      "completion_tokens": 53,
+      "error": "未設定 OPENAI_API_KEY，改用離線敘事引擎。",
+      "input_preview": "夜蘭 (MP=120) | 輸入=潮水攻擊",
+      "output_text": "intended=normal -> executed=normal (普攻・潛形隱曜弓) | 屬於靈活基礎攻勢與蓄力，最貼近普攻「潛形隱曜弓」。"
+    },
+    {
+      "timestamp": "2026-12-08T20:34:21",
+      "task_id": "combat_intent_classifier",
+      "task_name": "AI 戰鬥判招裁判: 自由攻擊語意匹配三招",
+      "model": "gpt-5-nano",
+      "mode": "offline_fallback",
+      "prompt_tokens": 479,
+      "completion_tokens": 49,
+      "error": "未設定 OPENAI_API_KEY，改用離線敘事引擎。",
+      "input_preview": "賽諾 (MP=125) | 輸入=踢他蛋蛋",
+      "output_text": "intended=normal -> executed=normal (普攻・七聖槍術) | 屬於靈活基礎攻勢與蓄力，最貼近普攻「七聖槍術」。"
+    },
+    {
+      "timestamp": "2026-12-08T20:34:35",
+      "task_id": "combat_intent_classifier",
+      "task_name": "AI 戰鬥判招裁判: 自由攻擊語意匹配三招",
+      "model": "gpt-5-nano",
+      "mode": "offline_fallback",
+      "prompt_tokens": 463,
+      "completion_tokens": 65,
+      "error": "未設定 OPENAI_API_KEY，改用離線敘事引擎。",
+      "input_preview": "夜蘭 (MP=120) | 輸入=burst",
+      "output_text": "intended=burst -> executed=burst (元素爆發（大招）・淵圖玲瓏骰・玄幽連矢) | 攻擊描寫具終極爆發氣勢，最貼近大招「淵圖玲瓏骰・玄幽連矢」。"
+    },
+    {
+      "timestamp": "2026-12-08T20:37:53",
+      "task_id": "combat_intent_classifier",
+      "task_name": "AI 戰鬥判招裁判: 自由攻擊語意匹配三招",
+      "model": "gpt-5-nano",
+      "mode": "offline_fallback",
+      "prompt_tokens": 466,
+      "completion_tokens": 53,
+      "error": "未設定 OPENAI_API_KEY，改用離線敘事引擎。",
+      "input_preview": "夜蘭 (MP=50) | 輸入=奶子攻擊",
+      "output_text": "intended=normal -> executed=normal (普攻・潛形隱曜弓) | 屬於靈活基礎攻勢與蓄力，最貼近普攻「潛形隱曜弓」。"
+    },
+    {
+      "timestamp": "2026-12-08T20:38:06",
+      "task_id": "combat_intent_classifier",
+      "task_name": "AI 戰鬥判招裁判: 自由攻擊語意匹配三招",
+      "model": "gpt-5-nano",
+      "mode": "offline_fallback",
+      "prompt_tokens": 476,
+      "completion_tokens": 75,
+      "error": "未設定 OPENAI_API_KEY，改用離線敘事引擎。",
+      "input_preview": "賽諾 (MP=125) | 輸入=burst",
+      "output_text": "intended=burst -> executed=burst (元素爆發（大招）・聖儀・煢狼驅逐・冥途啟示) | 攻擊描寫具終極爆發氣勢，最貼近大招「聖儀・煢狼驅逐・冥途啟示」。"
+    },
+    {
+      "timestamp": "2026-12-08T20:39:23",
+      "task_id": "combat_intent_classifier",
+      "task_name": "AI 戰鬥判招裁判: 自由攻擊語意匹配三招",
+      "model": "gpt-5-nano",
+      "mode": "offline_fallback",
+      "prompt_tokens": 465,
+      "completion_tokens": 55,
+      "error": "未設定 OPENAI_API_KEY，改用離線敘事引擎。",
+      "input_preview": "夜蘭 (MP=67) | 輸入=burst",
+      "output_text": "intended=burst -> executed=skill (元素戰技・淵圖玲瓏骰) | 攻擊描寫具終極爆發氣勢，最貼近大招「淵圖玲瓏骰・玄幽連矢」。"
+    },
+    {
+      "timestamp": "2026-12-08T20:39:30",
+      "task_id": "combat_intent_classifier",
+      "task_name": "AI 戰鬥判招裁判: 自由攻擊語意匹配三招",
+      "model": "gpt-5-nano",
+      "mode": "offline_fallback",
+      "prompt_tokens": 478,
+      "completion_tokens": 64,
+      "error": "未設定 OPENAI_API_KEY，改用離線敘事引擎。",
+      "input_preview": "賽諾 (MP=55) | 輸入=burst",
+      "output_text": "intended=burst -> executed=skill (元素戰技・聖儀・煢狼驅逐) | 攻擊描寫具終極爆發氣勢，最貼近大招「聖儀・煢狼驅逐・冥途啟示」。"
+    },
+    {
+      "timestamp": "2026-12-08T20:39:34",
+      "task_id": "combat_intent_classifier",
+      "task_name": "AI 戰鬥判招裁判: 自由攻擊語意匹配三招",
+      "model": "gpt-5-nano",
+      "mode": "offline_fallback",
+      "prompt_tokens": 466,
+      "completion_tokens": 53,
+      "error": "未設定 OPENAI_API_KEY，改用離線敘事引擎。",
+      "input_preview": "夜蘭 (MP=32) | 輸入=budt",
+      "output_text": "intended=normal -> executed=normal (普攻・潛形隱曜弓) | 屬於靈活基礎攻勢與蓄力，最貼近普攻「潛形隱曜弓」。"
+    },
+    {
+      "timestamp": "2026-12-08T20:39:38",
+      "task_id": "combat_intent_classifier",
+      "task_name": "AI 戰鬥判招裁判: 自由攻擊語意匹配三招",
+      "model": "gpt-5-nano",
+      "mode": "offline_fallback",
+      "prompt_tokens": 479,
+      "completion_tokens": 49,
+      "error": "未設定 OPENAI_API_KEY，改用離線敘事引擎。",
+      "input_preview": "賽諾 (MP=20) | 輸入=butt",
+      "output_text": "intended=normal -> executed=normal (普攻・七聖槍術) | 屬於靈活基礎攻勢與蓄力，最貼近普攻「七聖槍術」。"
+    },
+    {
+      "timestamp": "2026-12-08T20:39:38",
+      "task_id": "task_3_battle_narration",
+      "task_name": "Task 3: 史詩戰鬥敘事與動態戰況解說員 (消化 Task 2 + 戰報)",
+      "model": "gpt-5-nano",
+      "mode": "offline_fallback",
+      "prompt_tokens": 1040,
+      "completion_tokens": 188,
+      "error": "未設定 OPENAI_API_KEY，改用離線敘事引擎。",
+      "input_preview": "Enemy=北風的王狼・安德留斯試煉 | Victory=True | Dmg=639",
+      "output_text": "戰鼓在空氣中炸裂！夜蘭 與 賽諾 憶起《見聞錄》中記載的線索（「先前的情報準備」），面對「北風的王狼・安德留斯試煉」毫無懼色。歷經 2 個驚險回合的攻防，隊伍靈活引爆【感電】，累計傾瀉出高達 639 點的毀滅性傷害！隨着最後一道元素餘暉消散，此役宣告【勝利】！\n[戰報摘要] 夜蘭 與 賽諾 激戰「北風的王狼・安德留斯試煉」2 回合（累計 639 傷，觸發 感電），結局：勝利。"
+    },
+    {
+      "timestamp": "2026-12-08T20:39:38",
+      "task_id": "task_2_memory_digest",
+      "task_name": "Task 2: 旅行者見聞與情報提煉器 (消化 Task 1 / 戰報)",
+      "model": "gpt-5-nano",
+      "mode": "offline_fallback",
+      "prompt_tokens": 478,
+      "completion_tokens": 165,
+      "error": "未設定 OPENAI_API_KEY，改用離線敘事引擎。",
+      "input_preview": "Source=魔王級戰鬥紀錄 | 夜蘭 與 賽諾 激戰「北風的王狼・安德留斯試煉」2 回合（累計 639 傷，觸發 感電），結局：勝利。",
+      "output_text": "{\n  \"npc_impressions\": [],\n  \"boss_hints\": [],\n  \"world_rumors\": [\n    \"夜蘭 與 賽諾 激戰「北風的王狼・安德留斯試煉」2 回合（累計 639 傷，觸發 感電），結局：勝利。\"\n  ],\n  \"digest_summary\": \"旅人已累積 0 筆 NPC 交情與 1 則戰果傳聞；下個威脅線索：下一位魔王為第 2 順位「若陀龍王・岩脈甦醒」，弱點：水 / 冰 / 草（多元素反應與高輸出突破岩殼）。\"\n}"
+    },
+    {
+      "timestamp": "2026-12-08T20:41:53",
+      "task_id": "companion_bond_chat",
+      "task_name": "夥伴好感互動: 夜蘭 (好感 25/100)",
+      "model": "gpt-5-nano",
+      "mode": "offline_fallback",
+      "prompt_tokens": 320,
+      "completion_tokens": 68,
+      "error": "未設定 OPENAI_API_KEY，改用離線敘事引擎。",
+      "input_preview": "夜蘭 | 好感=25 | 訊息=寶貝在幹嘛",
+      "output_text": "「原來如此，Last。「獵物自己走進水絲裡的聲音，還真悅耳呢。站穩了，這一回合我可不會手軟。」如果在蒙德・風起地遇到強敵，隨時叫我上場就好。」"
+    },
+    {
+      "timestamp": "2026-12-08T20:42:34",
+      "task_id": "companion_bond_chat",
+      "task_name": "夥伴好感互動: 夜蘭 (好感 50/100)",
+      "model": "gpt-5-nano",
+      "mode": "offline_fallback",
+      "prompt_tokens": 384,
+      "completion_tokens": 72,
+      "error": "未設定 OPENAI_API_KEY，改用離線敘事引擎。",
+      "input_preview": "夜蘭 | 好感=50 | 訊息=今天冒險辛苦了！",
+      "output_text": "「「獵物自己走進水絲裡的聲音，還真悅耳呢。站穩了，這一回合我可不會手軟。」 對了，Last，剛才你提到的事我很在意呢，下次休整時再多跟我聊聊吧！」"
+    },
+    {
+      "timestamp": "2026-12-08T20:42:47",
+      "task_id": "companion_bond_chat",
+      "task_name": "夥伴好感互動: 夜蘭 (好感 75/100)",
+      "model": "gpt-5-nano",
+      "mode": "offline_fallback",
+      "prompt_tokens": 467,
+      "completion_tokens": 72,
+      "error": "未設定 OPENAI_API_KEY，改用離線敘事引擎。",
+      "input_preview": "夜蘭 | 好感=75 | 訊息=你奶子好大",
+      "output_text": "「「獵物自己走進水絲裡的聲音，還真悅耳呢。站穩了，這一回合我可不會手軟。」 對了，Last，剛才你提到的事我很在意呢，下次休整時再多跟我聊聊吧！」"
+    }
+  ],
+  "llm_prompt_tokens": 6927,
+  "llm_completion_tokens": 1081
+}

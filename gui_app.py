@@ -2382,12 +2382,12 @@ class TeyvatRPGApp:
         w_rarity = int(wp_data["rarity"]) if wp_data else 1
 
         overlay = tk.Canvas(
-            self.center_stage, width=650, height=250, bg=BG_DARK,
+            self.center_stage, width=740, height=290, bg=BG_DARK,
             highlightbackground=BORDER_GOLD, highlightthickness=2,
         )
-        overlay.place(relx=0.5, rely=0.52, anchor="center")
+        overlay.place(relx=0.5, rely=0.50, anchor="center")
 
-        total_frames = 22
+        total_frames = 36
 
         def step(idx: int) -> None:
             if not overlay.winfo_exists():
@@ -2402,7 +2402,7 @@ class TeyvatRPGApp:
             draw_burst_cutscene_frame(
                 overlay, char_data, w_type, w_rarity, idx, total_frames=total_frames
             )
-            self.root.after(42, lambda: step(idx + 1))
+            self.root.after(32, lambda: step(idx + 1))
 
         step(0)
 

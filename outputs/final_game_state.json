@@ -1,71 +1,37 @@
 {
-  "saved_at": "2026-12-08T19:04:13",
+  "saved_at": "2026-12-08T20:42:47",
   "model_used": "gpt-5-nano",
   "summary": {
-    "player_name": "Ｈｏｗａｒｄ　Ｌｉａｏ",
-    "ending_status": "Ｈｏｗａｒｄ　Ｌｉａｏ 主動休整・提瓦特中場回顧",
-    "coins": 999999999,
-    "owned_characters_count": 40,
+    "player_name": "Last",
+    "ending_status": "冒險進行中",
+    "coins": 28,
+    "owned_characters_count": 6,
     "owned_characters": [
       "旅行者",
-      "可莉",
-      "莫娜",
-      "刻晴",
-      "芭芭拉",
-      "雷澤",
-      "那維萊特",
-      "阿蕾奇諾",
-      "麗莎",
-      "神里綾人",
-      "迪盧克",
-      "賽諾",
-      "白朮",
-      "魈",
-      "楓原萬葉",
-      "胡桃",
-      "迪奧娜",
-      "納西妲",
-      "芙寧娜",
-      "菲謝爾",
-      "砂糖",
-      "凱亞",
       "夜蘭",
-      "溫迪",
-      "諾艾爾",
-      "琴",
-      "神里綾華",
-      "甘雨",
-      "雷電將軍",
-      "提納里",
-      "凝光",
-      "班尼特",
-      "八重神子",
-      "娜維婭",
-      "行秋",
-      "鍾離",
+      "迪奧娜",
+      "賽諾",
       "宵宮",
-      "艾爾海森",
-      "安柏",
-      "流浪者"
+      "甘雨"
     ],
     "active_party": [
-      "魈",
-      "鍾離"
+      "夜蘭",
+      "宵宮"
     ],
     "party_details": [
       {
-        "name": "魈",
-        "element": "風",
-        "weapon_type": "長槍",
-        "equipped_weapon": "未裝備",
-        "equipped_artifacts_count": 0,
+        "name": "夜蘭",
+        "element": "水",
+        "weapon_type": "弓",
+        "equipped_weapon": "絕弦",
+        "equipped_artifacts_count": 4,
         "active_4pc_set": "無"
       },
       {
-        "name": "鍾離",
-        "element": "岩",
-        "weapon_type": "長槍",
-        "equipped_weapon": "護摩之杖",
+        "name": "宵宮",
+        "element": "火",
+        "weapon_type": "弓",
+        "equipped_weapon": "獵弓",
         "equipped_artifacts_count": 0,
         "active_4pc_set": "無"
       }
@@ -74,20 +40,20 @@
     "defeated_bosses": [
       "北風的王狼・安德留斯試煉"
     ],
-    "weapons_owned_count": 34,
-    "artifacts_owned_count": 6,
-    "total_gacha_pulls": 356,
+    "weapons_owned_count": 9,
+    "artifacts_owned_count": 4,
+    "total_gacha_pulls": 38,
     "stats": {
-      "normal_wins": 3,
+      "normal_wins": 2,
       "boss_wins": 1,
-      "total_gacha_pulls": 356,
-      "npc_chats": 3,
+      "total_gacha_pulls": 38,
+      "npc_chats": 0,
       "artifacts_sold": 0,
-      "coins_earned": 766,
-      "coins_spent": 1825
+      "coins_earned": 218,
+      "coins_spent": 190
     }
   },
-  "current_region_id": "inazuma_tenshukaku",
+  "current_region_id": "mondstadt_windrise",
   "defeated_boss_ids": [
     "boss_1"
   ],
@@ -96,297 +62,125 @@
     "wp_catalyst_1",
     "wp_bow_1",
     "wp_polearm_1",
-    "wp_bow_3",
-    "wp_bow_4",
-    "wp_polearm_4",
-    "wp_sword_3",
-    "wp_polearm_3",
-    "wp_catalyst_3",
-    "wp_catalyst_5",
     "wp_catalyst_4",
-    "wp_sword_5",
-    "wp_polearm_5",
+    "wp_catalyst_3",
+    "wp_bow_4",
     "wp_boss_1"
   ],
   "equipped_weapons": {
-    "traveler": "wp_638ebe5d",
-    "zhongli": "wp_3d5b840e",
-    "klee": "wp_dbdc1756"
+    "traveler": "wp_0bb952f7",
+    "yelan": "wp_c6344e6e",
+    "cyno": "wp_ac2579e4",
+    "yoimiya": "wp_0b546026"
   },
   "equipped_artifacts": {
     "traveler": {},
-    "klee": {
-      "生之花": "art_fb43bd9c",
-      "空之杯": "art_c1bb1aac",
-      "死之羽": "art_4a76012d"
+    "yelan": {
+      "時之沙": "art_65c73854",
+      "死之羽": "art_06bf3762",
+      "生之花": "art_d8fecd05",
+      "空之杯": "art_b2ebb1e1"
     },
-    "mona": {},
-    "keqing": {},
-    "barbara": {},
-    "razor": {},
-    "neuvillette": {},
-    "arlecchino": {},
-    "lisa": {},
-    "ayato": {},
-    "diluc": {},
-    "cyno": {},
-    "baizhu": {},
-    "xiao": {},
-    "kazuha": {},
-    "hutao": {},
     "diona": {},
-    "nahida": {},
-    "furina": {},
-    "fischl": {},
-    "sucrose": {},
-    "kaeya": {},
-    "yelan": {},
-    "venti": {},
-    "noelle": {},
-    "jean": {},
-    "ayaka": {},
-    "ganyu": {},
-    "raiden": {},
-    "tighnari": {},
-    "ningguang": {},
-    "bennett": {},
-    "yae_miko": {},
-    "navia": {},
-    "xingqiu": {},
-    "zhongli": {},
+    "cyno": {},
     "yoimiya": {},
-    "alhaitham": {},
-    "amber": {},
-    "wanderer": {}
+    "ganyu": {}
   },
   "weapon_inventory": [
     {
-      "uid": "wp_638ebe5d",
+      "uid": "wp_0bb952f7",
       "weapon_id": "wp_sword_1"
     },
     {
-      "uid": "wp_12080fc4",
+      "uid": "wp_18bdd751",
       "weapon_id": "wp_catalyst_1"
     },
     {
-      "uid": "wp_8e9f5c97",
+      "uid": "wp_0b546026",
       "weapon_id": "wp_bow_1"
     },
     {
-      "uid": "wp_d2ec7d20",
+      "uid": "wp_ac2579e4",
       "weapon_id": "wp_polearm_1"
     },
     {
-      "uid": "wp_8e01968d",
-      "weapon_id": "wp_bow_3"
-    },
-    {
-      "uid": "wp_e74b8b3a",
-      "weapon_id": "wp_bow_4"
-    },
-    {
-      "uid": "wp_603952c1",
-      "weapon_id": "wp_polearm_4"
-    },
-    {
-      "uid": "wp_ac65fed5",
-      "weapon_id": "wp_bow_4"
-    },
-    {
-      "uid": "wp_34968ef4",
-      "weapon_id": "wp_polearm_4"
-    },
-    {
-      "uid": "wp_d9baaa40",
-      "weapon_id": "wp_sword_3"
-    },
-    {
-      "uid": "wp_9f4f2065",
-      "weapon_id": "wp_polearm_3"
-    },
-    {
-      "uid": "wp_1a1f5eb3",
-      "weapon_id": "wp_catalyst_3"
-    },
-    {
-      "uid": "wp_2af43659",
-      "weapon_id": "wp_sword_3"
-    },
-    {
-      "uid": "wp_62d1c3d9",
-      "weapon_id": "wp_polearm_4"
-    },
-    {
-      "uid": "wp_6f184e0b",
-      "weapon_id": "wp_catalyst_3"
-    },
-    {
-      "uid": "wp_dbdc1756",
-      "weapon_id": "wp_catalyst_5"
-    },
-    {
-      "uid": "wp_8603aa76",
-      "weapon_id": "wp_polearm_3"
-    },
-    {
-      "uid": "wp_4ccb5f7f",
-      "weapon_id": "wp_polearm_3"
-    },
-    {
-      "uid": "wp_830c177d",
-      "weapon_id": "wp_catalyst_3"
-    },
-    {
-      "uid": "wp_11a86dde",
+      "uid": "wp_67e9f712",
       "weapon_id": "wp_catalyst_4"
     },
     {
-      "uid": "wp_29403fa6",
-      "weapon_id": "wp_sword_5"
-    },
-    {
-      "uid": "wp_337e9193",
-      "weapon_id": "wp_catalyst_5"
-    },
-    {
-      "uid": "wp_bde04bf6",
+      "uid": "wp_683c62e1",
       "weapon_id": "wp_catalyst_4"
     },
     {
-      "uid": "wp_3d5b840e",
-      "weapon_id": "wp_polearm_5"
-    },
-    {
-      "uid": "wp_8b8fa28f",
+      "uid": "wp_8b69ad52",
       "weapon_id": "wp_catalyst_3"
     },
     {
-      "uid": "wp_d863d702",
-      "weapon_id": "wp_sword_5"
+      "uid": "wp_c6344e6e",
+      "weapon_id": "wp_bow_4"
     },
     {
-      "uid": "wp_3d7aef75",
-      "weapon_id": "wp_polearm_4"
-    },
-    {
-      "uid": "wp_2f620020",
+      "uid": "wp_3212a607",
       "weapon_id": "wp_boss_1"
-    },
-    {
-      "uid": "wp_5b7c1f2b",
-      "weapon_id": "wp_catalyst_3"
-    },
-    {
-      "uid": "wp_ee602ea1",
-      "weapon_id": "wp_polearm_5"
-    },
-    {
-      "uid": "wp_89991e2c",
-      "weapon_id": "wp_sword_3"
-    },
-    {
-      "uid": "wp_678116a3",
-      "weapon_id": "wp_bow_3"
-    },
-    {
-      "uid": "wp_58ea0d51",
-      "weapon_id": "wp_polearm_4"
-    },
-    {
-      "uid": "wp_73cededb",
-      "weapon_id": "wp_catalyst_3"
     }
   ],
   "artifact_inventory": [
     {
-      "uid": "art_4a76012d",
-      "set_id": "gladiator",
-      "set_name": "角鬥士的終幕禮",
-      "slot": "死之羽",
-      "main_stat": "HP",
-      "main_label": "生命值上限",
-      "value": 59,
-      "sell_price": 1
-    },
-    {
-      "uid": "art_3c1e127d",
+      "uid": "art_65c73854",
       "set_id": "golden_troupe",
       "set_name": "黃金劇團",
-      "slot": "死之羽",
+      "slot": "時之沙",
       "main_stat": "ATK",
       "main_label": "基礎攻擊力",
-      "value": 7,
-      "sell_price": 1
-    },
-    {
-      "uid": "art_c1bb1aac",
-      "set_id": "gladiator",
-      "set_name": "角鬥士的終幕禮",
-      "slot": "空之杯",
-      "main_stat": "ATK",
-      "main_label": "基礎攻擊力",
-      "value": 9,
-      "sell_price": 1
-    },
-    {
-      "uid": "art_fb43bd9c",
-      "set_id": "gladiator",
-      "set_name": "角鬥士的終幕禮",
-      "slot": "生之花",
-      "main_stat": "MAX_MP",
-      "main_label": "魔力上限",
-      "value": 31,
+      "value": 16,
       "sell_price": 2
     },
     {
-      "uid": "art_d50a3106",
+      "uid": "art_06bf3762",
       "set_id": "crimson_witch",
       "set_name": "熾烈的炎之魔女",
       "slot": "死之羽",
-      "main_stat": "MAX_MP",
-      "main_label": "魔力上限",
-      "value": 27,
+      "main_stat": "HP",
+      "main_label": "生命值上限",
+      "value": 86,
       "sell_price": 2
     },
     {
-      "uid": "art_57d4a64f",
+      "uid": "art_d8fecd05",
       "set_id": "emblem",
       "set_name": "絕緣之旗印",
-      "slot": "理之冠",
+      "slot": "生之花",
       "main_stat": "HP",
       "main_label": "生命值上限",
-      "value": 85,
+      "value": 77,
+      "sell_price": 2
+    },
+    {
+      "uid": "art_b2ebb1e1",
+      "set_id": "gladiator",
+      "set_name": "角鬥士的終幕禮",
+      "slot": "空之杯",
+      "main_stat": "MAX_MP",
+      "main_label": "魔力上限",
+      "value": 33,
       "sell_price": 2
     }
   ],
   "memory_digest": {
-    "npc_impressions": [
-      "Howard LiAo，你以帥氣之姿安坐黃金席，成就觀眾席的第二幕。",
-      "若你們以雷、草、火三相共鳴締造華麗終章，舞台自會因你們而震動。",
-      "溫風透露北風王狼遇火便畏縮，若合力點燃熱焰或能喚回風之光並揭示其弱點",
-      "提醒需以敬畏觀之原海吞星之鯨的傳說",
-      "評註以雷、草、火共鳴，能譜出華麗終章"
-    ],
-    "boss_hints": [
-      "北風的王狼・安德留斯試煉弱點：火/雷，能觸發融化、超導反應或高頻普攻破盾",
-      "若陀龍王・岩脈甦醒：弱點為水/冰/草，多元素反應與高輸出可突破岩殼"
-    ],
+    "npc_impressions": [],
+    "boss_hints": [],
     "world_rumors": [
-      "雷、草、火三相共鳴回響在此刻被喚起，吞星之鯨深處秘密即將揭開",
-      "原海吞星之鯨正在深域地脈沉眠，可能在覺醒",
-      "楓丹廷深域雷草火共鳴被視為關鍵，深域成為觀眾焦點",
-      "安德留斯被雷草火共鳴擊敗，蒼風終章天空之刃現世，護盾50%減傷",
-      "北風王狼見火就畏縮，旅人以火焰聚力可喚醒風之光並揭示弱點"
+      "夜蘭 與 賽諾 激戰「北風的王狼・安德留斯試煉」2 回合（累計 639 傷，觸發 感電），結局：勝利。"
     ],
-    "digest_summary": "塞巴斯蒂安邀演，Howard以雷草火共鳴取勝，安德留斯倒地，天空之刃現世；北風王狼遇火畏縮，合力點燃可喚回風之光。陀龍王岩脈甦醒時，弱點為水/冰/草。"
+    "digest_summary": "旅人已累積 0 筆 NPC 交情與 1 則戰果傳聞；下個威脅線索：下一位魔王為第 2 順位「若陀龍王・岩脈甦醒」，弱點：水 / 冰 / 草（多元素反應與高輸出突破岩殼）。"
   },
   "battle_narratives": [
-    "雷草火共鳴結晶爆發，一擊致勝，安德留斯倒地，獲得蒼風終章天空之刃與50%減傷護盾。"
+    "夜蘭 與 賽諾 激戰「北風的王狼・安德留斯試煉」2 回合（累計 639 傷，觸發 感電），結局：勝利。"
   ],
-  "final_review": "【提瓦特冒險回顧報（Enjoyable Review）】\n\n頭條：雷草火三相共鳴震撼提瓦特，蒼風終章天空之刃現世  \n結局評語：休整歸隱\n\nHoward LiAo 坐鎮黃金席，魈與鍾離成了前線雙星。魈的長槍還未上膛，像武林新秀的未完待戰；鍾離握著護摩之杖，四件套空空如也卻穩如磐石。雷草火三相共鳴一出，結晶爆裂，一擊打碎安德留斯的盔甲與心防，蒼風終章天空之刃亦在雲間現身，光影如潮。NPC 印象與亂世評註紛至，眾人 aegis 降臨。旅人見聞錄稱：「Howard，你以帥氣之姿安坐黃金席，成就觀眾席的第二幕；雷、草、火共鳴締造華麗終章，舞台因你們而震動。」楓丹廷深域的謠言也說，深域雷草火共鳴是關鍵，陀龍王岩脈甦醒時，弱點在水/冰/草。安德留斯被擊潰，天空之刃現世，北風王狼見火就畏縮，旅人靠合力點燃可喚回風之光。最終，Howard 的寶箱並未空，卻也讓觀眾口袋多了些金光與笑聲。\n\n出戰隊伍與手氣點評：魈與鍾離雖裝備不足，卻靠雷草火共鳴打出爆表輸出，抽卡則像356次祈願的長途旅行，終於把天空之刃、護盾和多餘的金幣都裝進了口袋。武器34把、聖遺物6件，金幣近乎無盡，手氣像北風王狼遇火卻只得退避三舍，卻在關鍵時刻轉成勝利的火花。\n\n四行吟詩（押韻：光）\n風起雷鳴，魈鍾離雙星同舞於光\n雷草火共鳴，終章燈火照亮整座城的光\n安德留斯敗走，天空之刃化作海市蜃光\n休整歸隱，待雲開日再續提瓦特的光",
+  "final_review": "",
   "llm_token_usage": {
-    "prompt_tokens": 15399,
-    "completion_tokens": 58084,
-    "total_tokens": 73483
+    "prompt_tokens": 6927,
+    "completion_tokens": 1081,
+    "total_tokens": 8008
   }
 }
