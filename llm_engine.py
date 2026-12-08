@@ -822,6 +822,7 @@ class LLMEngine:
     ) -> Dict[str, Any]:
         """由 LLM 扮演玩家擁有的角色進行深度好感互動對話（繁體中文、貼合角色人設與好感階段）。"""
         story = char_data.get("story", {})
+        c_id = char_data.get("id", "")
         c_name = char_data.get("name", "夥伴")
         c_title = char_data.get("title", "")
         c_elem = char_data.get("element", "風")
@@ -830,15 +831,52 @@ class LLMEngine:
         c_overview = story.get("overview", "")
         c_voice = story.get("voice_line", "")
 
-        bond_stage = (
-            "摯友與靈魂羈絆（好感度已滿 100，極度信任旅人，語氣溫柔真摯且願意並肩作戰）"
-            if affection >= 100
-            else (
-                "非常熟稔的夥伴（好感度 50~99，語氣親切熟絡、會分享私下心事）"
-                if affection >= 50
-                else "剛同行不久的夥伴（好感度 0~49，保持角色原本個性與禮貌距離，但對旅人抱有好感）"
+        affectionate_female_ids = {
+            "traveler", "raiden", "furina", "ganyu", "hutao", "ayaka",
+            "ningguang", "yoimiya", "yelan", "yae_miko", "arlecchino",
+            "amber", "jean", "lisa", "noelle", "barbara", "fischl",
+            "sucrose", "mona", "keqing", "navia",
+        }
+        cute_young_female_ids = {"nahida", "klee", "diona"}
+
+        if c_id in affectionate_female_ids:
+            if affection >= 100:
+                bond_stage = (
+                    "心意相通的特別之人（好感度已滿 100）：你對旅人懷有滿滿的依戀與心動好感，"
+                    "語氣格外溫柔甜蜜、帶著一絲偏愛與撒嬌（或符合角色性格的害羞、溫柔撩撥與深情承諾），"
+                    "會主動關心旅人累不累，並表達最喜歡待在旅人身邊、想永遠一起走下去的心意。"
+                )
+            elif affection >= 50:
+                bond_stage = (
+                    "心動升溫的親密夥伴（好感度 50~99）：你對旅人非常有好感，語氣溫柔親切、偶爾帶著淡淡的臉紅害羞或輕快打趣，"
+                    "會主動找話題多留旅人聊一會兒，自然流露出對旅人的在意與偏愛。"
+                )
+            else:
+                bond_stage = (
+                    "充滿好感與期待的夥伴（好感度 0~49）：雖然剛熟識不久，但你對旅人一見如故、很有好感，"
+                    "語氣溫暖柔和、笑意盈盈，願意多分享自己的小心思，讓旅人感受到你真誠的喜悅與親切。"
+                )
+            tone_extra = (
+                "\n【語氣加成】你對旅人抱有明顯的好感與溫柔偏愛，請在符合原角色性格的前提下，"
+                "多展現溫柔體貼、輕微心動／害羞或俏皮親近的語氣（例如關心旅人、想和旅人單獨散步或看風景），讓對話既甜暖又有戀愛感般的陪伴氛圍（保持清新優雅不低俗）。"
             )
-        )
+        elif c_id in cute_young_female_ids:
+            bond_stage = (
+                "最最喜歡旅人的貼心小夥伴（好感度極高）：語氣天真可愛、充滿信賴與崇拜，總是開心地黏著旅人分享奇思妙想。"
+            )
+            tone_extra = "\n【語氣加成】語氣特別可愛熱情、充滿純真的喜歡與依賴感，讓旅人覺得非常療癒。"
+        else:
+            bond_stage = (
+                "摯友與靈魂羈絆（好感度已滿 100，極度信任旅人，語氣溫柔真摯且願意並肩作戰）"
+                if affection >= 100
+                else (
+                    "非常熟稔的夥伴（好感度 50~99，語氣親切熟絡、會分享私下心事）"
+                    if affection >= 50
+                    else "剛同行不久的夥伴（好感度 0~49，保持角色原本個性與禮貌距離，但對旅人抱有好感）"
+                )
+            )
+            tone_extra = ""
+
         unlock_note = (
             "\n【特別事件】就在剛才這句話後，你與旅人的羈絆正式覺醒（好感滿級），你在話尾自然地表達「為了你，我會發揮更強的實力（攻擊力 +10）」的決心！"
             if just_unlocked_bonus
@@ -850,8 +888,8 @@ class LLMEngine:
             f"角色背景：{c_overview}\n"
             f"代表語錄參考：{c_voice}\n"
             f"目前所在地：{region_name}｜對方稱呼：旅行者「{player_name}」\n"
-            f"目前好感階段：{bond_stage}{unlock_note}\n"
-            "請以第一人稱、自然生動的繁體中文直接回覆旅人（60~140字），\n"
+            f"目前好感階段：{bond_stage}{tone_extra}{unlock_note}\n"
+            "請以第一人稱、自然生動的繁體中文直接回覆旅人（70~150字），\n"
             "完全符合角色的性格、口癖與世界觀，不要跳出角色，也不要輸出 JSON 或旁白標籤。"
         )
 
@@ -866,11 +904,28 @@ class LLMEngine:
             f"【旅人「{player_name}」對你說】\n{user_message}"
         )
 
-        api_res = self._call_openai_chat(system_prompt, user_prompt, max_output_tokens=280)
+        api_res = self._call_openai_chat(system_prompt, user_prompt, max_output_tokens=300)
         if api_res["ok"] and api_res["content"]:
             reply = api_res["content"].strip()
         else:
-            if just_unlocked_bonus:
+            if c_id in affectionate_female_ids:
+                if just_unlocked_bonus:
+                    reply = (
+                        f"「{player_name}……老實說，和你一起走過{region_name}的每一段路，都是我最珍惜的時光。"
+                        f"只要待在你身邊，心就會不自覺地暖起來呢。今後不管遇到多強的敵人，我都會為你全力以赴——"
+                        f"感受到我的心意了嗎？我們的羈絆讓我變得更強了（ATK +10）♪」"
+                    )
+                elif affection >= 50:
+                    reply = (
+                        f"「呼呼，{player_name}每次來找我聊天，我的心情就會變好好呢。{c_voice or ''}"
+                        f"等一下冒險結束後，要不要只剩下我們兩個人，一起在{region_name}吹吹風、多聊一會兒？」"
+                    )
+                else:
+                    reply = (
+                        f"「呀，{player_name}，真高興你主動來找我說話呢！{c_voice or ''}"
+                        f"在{region_name}和你並肩冒險讓我特別安心，累了的話隨時可以靠過來跟我聊聊喔。」"
+                    )
+            elif just_unlocked_bonus:
                 reply = (
                     f"「{player_name}，和你一起走過這麼多風景，我才明白並肩作戰的意義。"
                     f"今後無論面對多強的敵人，我都為你全力以赴——感受到了嗎？我們的羈絆讓我更強了（ATK +10）！」"
