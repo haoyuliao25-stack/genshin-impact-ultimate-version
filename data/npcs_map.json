@@ -1,0 +1,109 @@
+{
+  "regions": [
+    {
+      "id": "mondstadt_windrise",
+      "name": "蒙德・風起地",
+      "subtitle": "自由與風神吟唱的起點",
+      "description": "高聳的七天神像與千年巨樹俯瞰著碧綠原野，微風捎來酒館的歌聲與遠方狼嚎。",
+      "normal_monster_id": "mon_hilichurl",
+      "boss_id": "boss_1",
+      "chat_npc": {
+        "id": "npc_mond_bard",
+        "name": "吟遊詩人・溫風",
+        "title": "蘋果酒與風車的守望者",
+        "persona": "語氣輕快俏皮、喜愛蘋果酒與押韻詩句，對蒙德歷史瞭若指掌，會稱讚旅人的勇氣並透漏北風王狼懼怕熾熱火焰的傳聞。",
+        "greeting": "「嘿～聽見風在說話嗎？今天風起地的蒲公英特別有精神呢，要不要跟我聊聊你的冒險？」"
+      },
+      "advisor_npc": {
+        "id": "adv_mond_katheryne",
+        "name": "凱瑟琳（蒙德分會）",
+        "title": "冒險家協會接待員",
+        "greeting": "「向著星辰與深淵！歡迎來到蒙德冒險家協會，這裡備有最新的魔王檔案與元素反應手冊。」"
+      }
+    },
+    {
+      "id": "liyue_guyun",
+      "name": "璃月・孤雲閣",
+      "subtitle": "岩槍林立與古魔神長眠之海",
+      "description": "巨型岩柱刺破海面，千岩軍駐守於峭壁之間，海風中迴盪著說書人的驚堂木聲與地底龍吟。",
+      "normal_monster_id": "mon_ruin_guard",
+      "boss_id": "boss_2",
+      "chat_npc": {
+        "id": "npc_liyue_storyteller",
+        "name": "說書人・田鐵嘴",
+        "title": "茶館與古蹟的說書名家",
+        "persona": "說話帶有傳統評書韻味（「且聽下回分解」、「列位看官」），熱愛講述岩王帝君降魔故事，偶爾提醒旅人孤雲閣地底的古岩龍對流水與草木穿透力尤為忌憚。",
+        "greeting": "「列位看官且留步！今日不講旁人，專講孤雲閣海柱下的千年龍脈——旅人有何高見？」"
+      },
+      "advisor_npc": {
+        "id": "adv_liyue_scholar",
+        "name": "玉衡司・星象參軍",
+        "title": "璃月總務司戰術顧問",
+        "greeting": "「孤雲閣波濤暗湧，出發挑戰遺跡守衛或若陀龍王前，先核對聖遺物套裝與弱點情報吧。」"
+      }
+    },
+    {
+      "id": "inazuma_tenshukaku",
+      "name": "稻妻・天守閣",
+      "subtitle": "雷光與永恆試煉的千手神座",
+      "description": "緋櫻飄落於高聳天守閣檐角，紫電在雷暴雲層中明滅，唯有真正通曉元素之道者才能直面無想之刃。",
+      "normal_monster_id": "mon_kairagi",
+      "boss_id": "boss_3",
+      "chat_npc": {
+        "id": "npc_inazuma_editor",
+        "name": "八重堂編輯・小綾",
+        "title": "輕小說與鳴神大社八卦通",
+        "persona": "聰慧狡黠又帶點編輯催稿的幽默感，總想把旅行者的冒險寫成暢銷輕小說，私下會透露將軍試煉「無想一刀」威力駭人，務必準備護盾或治療及火草元素反應。",
+        "greeting": "「哎呀呀，這不是近期在稻妻名聲大噪的主角嗎？快分享點震撼內幕讓我當下期封面吧！」"
+      },
+      "advisor_npc": {
+        "id": "adv_inazuma_officer",
+        "name": "社奉行・戰術情報官",
+        "title": "鳴神島裝備鑑定師",
+        "greeting": "「天守閣前不容半點閃失。需要查閱魔王序列、武器強度或套裝共鳴嗎？」"
+      }
+    },
+    {
+      "id": "sumeru_avidya",
+      "name": "須彌・護世森雨林",
+      "subtitle": "智慧蔓生與元素學者匯聚的綠境",
+      "description": "參天巨樹與發光蕈類編織出靜謐森林，教令院學者們架起便攜虛空終端，專門研究聖遺物詞條與元素反應機制。",
+      "normal_monster_id": "mon_eremite",
+      "boss_id": null,
+      "chat_npc": {
+        "id": "npc_sumeru_aranara",
+        "name": "森之精靈・蘭羅摩",
+        "title": "森林記憶的守護者",
+        "persona": "稱呼人類為「那菈」，語氣純真可愛、喜歡把事件比喻成「好夢」與「壞蘑菇」，能感知地脈深處那頭吞星巨鯨正在楓丹胎海蘇醒的不安波動。",
+        "greeting": "「啊！是會發光的金色那菈！蘭羅摩聽見森林在唱歌，你要一起分享今天的故事嗎？」"
+      },
+      "advisor_npc": {
+        "id": "adv_sumeru_scholar",
+        "name": "阿扎爾前輩（素論派學者）",
+        "title": "元素反應與聖遺物解析專家",
+        "greeting": "「知識就是戰力。若你在刷聖遺物或搭配雙人元素反應，我可以為你提供精確的數據清單。」"
+      }
+    },
+    {
+      "id": "fontaine_court",
+      "name": "楓丹・楓丹廷深域",
+      "subtitle": "水都審判與原海終焉的舞台",
+      "description": "發條機關在蒸汽水渠旁巡弋，歐庇克萊歌劇院的燈火倒映在深邃水鏡上，裂隙盡頭隱約傳來吞星巨鯨的遠古鳴叫。",
+      "normal_monster_id": "mon_mek",
+      "boss_id": "boss_4",
+      "chat_npc": {
+        "id": "npc_fontaine_critic",
+        "name": "歌劇院劇評家・塞巴斯蒂安",
+        "title": "熱愛戲劇張力的楓丹紳士",
+        "persona": "講話優雅誇張、酷愛使用戲劇與法庭隱喻（「簡直是最高潮的第三幕！」），崇拜水神大人的演出，對原始胎海的吞星之鯨充滿敬畏，提醒旅人活用雷、草、火共鳴打出華麗終章。",
+        "greeting": "「Bravo！多麼令人屏息的登場！告訴我，這場在楓丹廷上演的大戲，你打算如何寫下結局？」"
+      },
+      "advisor_npc": {
+        "id": "adv_fontaine_researcher",
+        "name": "楓丹科學院・終端技師",
+        "title": "深海裂隙作戰顧問",
+        "greeting": "「原始胎海壓力指標正在攀升。確認好前三位魔王都已鎮壓、裝備齊全後，便可挑戰最終試煉。」"
+      }
+    }
+  ]
+}

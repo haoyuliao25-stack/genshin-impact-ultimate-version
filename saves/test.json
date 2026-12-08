@@ -1,0 +1,118 @@
+{
+  "version": 2,
+  "saved_at": "2026-12-08T14:34:21",
+  "player_name": "test",
+  "coins": 30,
+  "owned_characters": [
+    "traveler",
+    "wanderer",
+    "furina"
+  ],
+  "active_party": [
+    "wanderer",
+    "furina"
+  ],
+  "weapon_inventory": {
+    "wp_cd2bd418": {
+      "uid": "wp_cd2bd418",
+      "weapon_id": "wp_sword_1"
+    },
+    "wp_3eac6a72": {
+      "uid": "wp_3eac6a72",
+      "weapon_id": "wp_catalyst_1"
+    },
+    "wp_47fa5af5": {
+      "uid": "wp_47fa5af5",
+      "weapon_id": "wp_bow_1"
+    },
+    "wp_d5eac20e": {
+      "uid": "wp_d5eac20e",
+      "weapon_id": "wp_polearm_1"
+    },
+    "wp_7b483016": {
+      "uid": "wp_7b483016",
+      "weapon_id": "wp_polearm_3"
+    },
+    "wp_12431be4": {
+      "uid": "wp_12431be4",
+      "weapon_id": "wp_sword_3"
+    },
+    "wp_7a9990fc": {
+      "uid": "wp_7a9990fc",
+      "weapon_id": "wp_catalyst_4"
+    }
+  },
+  "discovered_weapon_ids": [
+    "wp_sword_1",
+    "wp_catalyst_1",
+    "wp_bow_1",
+    "wp_polearm_1",
+    "wp_polearm_3",
+    "wp_sword_3",
+    "wp_catalyst_4"
+  ],
+  "equipped_weapons": {
+    "traveler": "wp_cd2bd418",
+    "wanderer": "wp_7a9990fc",
+    "furina": "wp_12431be4"
+  },
+  "artifact_inventory": {},
+  "equipped_artifacts": {
+    "traveler": {},
+    "wanderer": {},
+    "furina": {}
+  },
+  "current_region_id": "mondstadt_windrise",
+  "region_positions": {
+    "mondstadt_windrise": [
+      0.16,
+      0.72
+    ],
+    "liyue_guyun": [
+      0.14,
+      0.65
+    ],
+    "inazuma_tenshukaku": [
+      0.15,
+      0.72
+    ]
+  },
+  "character_vitals": {},
+  "defeated_boss_ids": [],
+  "npc_reward_counts": {},
+  "memory_digest": {
+    "npc_impressions": [],
+    "boss_hints": [],
+    "world_rumors": [],
+    "digest_summary": "旅人「test」剛領取新手大禮包踏上蒙德風起地，一切故事才正要開始。"
+  },
+  "battle_narratives": [],
+  "final_review": "",
+  "ending_status": "冒險進行中",
+  "stats": {
+    "normal_wins": 0,
+    "boss_wins": 0,
+    "total_gacha_pulls": 20,
+    "npc_chats": 0,
+    "artifacts_sold": 0,
+    "coins_earned": 130,
+    "coins_spent": 100
+  },
+  "play_log": [
+    "[14:27:32] 「test」開啟冒險：獲得初始角色「旅行者」、4 把基礎一星武器與新手禮包 100 金幣！",
+    "[14:28:02] 新角色「流浪者」已自動編入 2 人出戰隊伍！",
+    "[14:28:02] 角色池 10 連祈願（花費 50 金幣）：抽中角色 ['流浪者', '芙寧娜']，安慰獎 +16 金幣，退費 +0 金幣。",
+    "[14:28:12] 武器池 10 連祈願（花費 50 金幣）：抽中武器 ['白纓槍', '黎明神劍', '流浪樂章']，安慰獎 +14 金幣。",
+    "[14:28:24] 更新出戰隊伍為：旅行者、流浪者",
+    "[14:28:31] 更新出戰隊伍為：流浪者、芙寧娜",
+    "[14:28:42] 「流浪者」裝備了武器「流浪樂章」（ATK +25）。",
+    "[14:28:48] 「芙寧娜」裝備了武器「黎明神劍」（ATK +15）。",
+    "[14:29:23] 切換區域地圖至「璃月・孤雲閣」。",
+    "[14:29:26] 切換區域地圖至「稻妻・天守閣」。",
+    "[14:34:08] 切換區域地圖至「蒙德・風起地」。",
+    "[14:34:12] 進度已儲存至存檔「test.json」。"
+  ],
+  "llm_task_logs": [],
+  "llm_prompt_tokens": 0,
+  "llm_completion_tokens": 0
+}

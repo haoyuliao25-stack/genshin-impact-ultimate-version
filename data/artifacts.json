@@ -1,0 +1,116 @@
+{
+  "slots": [
+    "生之花",
+    "死之羽",
+    "時之沙",
+    "空之杯",
+    "理之冠"
+  ],
+  "main_stat_pool": [
+    {
+      "stat": "HP",
+      "label": "生命值上限",
+      "min_val": 45,
+      "max_val": 95
+    },
+    {
+      "stat": "ATK",
+      "label": "基礎攻擊力",
+      "min_val": 7,
+      "max_val": 16
+    },
+    {
+      "stat": "MAX_MP",
+      "label": "魔力上限",
+      "min_val": 15,
+      "max_val": 35
+    }
+  ],
+  "sets": [
+    {
+      "id": "gladiator",
+      "name": "角鬥士的終幕禮",
+      "theme": "古代角鬥士的榮耀與無雙戰意",
+      "four_piece_name": "終幕的鋼鐵裁決",
+      "four_piece_desc": "裝備 4 件時，角色總攻擊力提升 25%，普攻傷害額外提升 15%。",
+      "bonuses": {
+        "atk_pct": 0.25,
+        "normal_dmg_pct": 0.15,
+        "skill_dmg_pct": 0.0,
+        "reaction_dmg_pct": 0.0,
+        "max_mp_flat": 0,
+        "mp_regen_per_turn": 0,
+        "crit_rate_pct": 0.0,
+        "dmg_reduction_pct": 0.0
+      }
+    },
+    {
+      "id": "crimson_witch",
+      "name": "熾烈的炎之魔女",
+      "theme": "焚盡世間魔物的赤紅烈焰執念",
+      "four_piece_name": "焚世元素共振",
+      "four_piece_desc": "裝備 4 件時，元素反應加成傷害提升 30%，元素技能傷害提升 20%。",
+      "bonuses": {
+        "atk_pct": 0.0,
+        "normal_dmg_pct": 0.0,
+        "skill_dmg_pct": 0.2,
+        "reaction_dmg_pct": 0.3,
+        "max_mp_flat": 0,
+        "mp_regen_per_turn": 0,
+        "crit_rate_pct": 0.0,
+        "dmg_reduction_pct": 0.0
+      }
+    },
+    {
+      "id": "viridescent",
+      "name": "翠綠之影",
+      "theme": "穿梭林間的無形獵手與輕盈風息",
+      "four_piece_name": "翠風庇佑與回響",
+      "four_piece_desc": "裝備 4 件時，元素反應傷害提升 20%，每回合額外回復 10 MP，且受到傷害減少 15%。",
+      "bonuses": {
+        "atk_pct": 0.0,
+        "normal_dmg_pct": 0.0,
+        "skill_dmg_pct": 0.0,
+        "reaction_dmg_pct": 0.2,
+        "max_mp_flat": 0,
+        "mp_regen_per_turn": 10,
+        "crit_rate_pct": 0.0,
+        "dmg_reduction_pct": 0.15
+      }
+    },
+    {
+      "id": "emblem",
+      "name": "絕緣之旗印",
+      "theme": "閃電與永恆之志交織的武士旗印",
+      "four_piece_name": "斷絕萬念的充能循環",
+      "four_piece_desc": "裝備 4 件時，魔力上限 +40，每回合自動額外回復 15 MP，元素技能傷害提升 25%。",
+      "bonuses": {
+        "atk_pct": 0.0,
+        "normal_dmg_pct": 0.0,
+        "skill_dmg_pct": 0.25,
+        "reaction_dmg_pct": 0.0,
+        "max_mp_flat": 40,
+        "mp_regen_per_turn": 15,
+        "crit_rate_pct": 0.0,
+        "dmg_reduction_pct": 0.0
+      }
+    },
+    {
+      "id": "golden_troupe",
+      "name": "黃金劇團",
+      "theme": "楓丹華麗歌劇與永恆不謝的舞台",
+      "four_piece_name": "劇團的華彩謝幕",
+      "four_piece_desc": "裝備 4 件時，元素技能傷害大幅提升 40%，並獲得 +15% 暴擊率（暴擊造成 1.5 倍傷害）。",
+      "bonuses": {
+        "atk_pct": 0.0,
+        "normal_dmg_pct": 0.0,
+        "skill_dmg_pct": 0.4,
+        "reaction_dmg_pct": 0.0,
+        "max_mp_flat": 0,
+        "mp_regen_per_turn": 0,
+        "crit_rate_pct": 0.15,
+        "dmg_reduction_pct": 0.0
+      }
+    }
+  ]
+}

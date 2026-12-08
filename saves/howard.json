@@ -1,0 +1,229 @@
+{
+  "version": 2,
+  "saved_at": "2026-12-08T01:24:33",
+  "player_name": "howard",
+  "coins": 44,
+  "owned_characters": [
+    "traveler",
+    "neuvillette",
+    "venti",
+    "mona",
+    "navia"
+  ],
+  "active_party": [
+    "neuvillette",
+    "venti"
+  ],
+  "weapon_inventory": {
+    "wp_13d8ffda": {
+      "uid": "wp_13d8ffda",
+      "weapon_id": "wp_sword_1"
+    },
+    "wp_323d1ffb": {
+      "uid": "wp_323d1ffb",
+      "weapon_id": "wp_catalyst_1"
+    },
+    "wp_6bdcba8e": {
+      "uid": "wp_6bdcba8e",
+      "weapon_id": "wp_bow_1"
+    },
+    "wp_9f261475": {
+      "uid": "wp_9f261475",
+      "weapon_id": "wp_polearm_1"
+    },
+    "wp_aa896ad3": {
+      "uid": "wp_aa896ad3",
+      "weapon_id": "wp_bow_3"
+    },
+    "wp_e1165cae": {
+      "uid": "wp_e1165cae",
+      "weapon_id": "wp_bow_4"
+    }
+  },
+  "discovered_weapon_ids": [
+    "wp_sword_1",
+    "wp_catalyst_1",
+    "wp_bow_1",
+    "wp_polearm_1",
+    "wp_bow_3",
+    "wp_bow_4"
+  ],
+  "equipped_weapons": {
+    "traveler": "wp_13d8ffda",
+    "neuvillette": "wp_323d1ffb",
+    "venti": "wp_e1165cae"
+  },
+  "artifact_inventory": {
+    "art_fe20953a": {
+      "uid": "art_fe20953a",
+      "set_id": "emblem",
+      "set_name": "絕緣之旗印",
+      "slot": "死之羽",
+      "main_stat": "MAX_MP",
+      "main_label": "魔力上限",
+      "value": 22,
+      "sell_price": 1
+    },
+    "art_2d926d93": {
+      "uid": "art_2d926d93",
+      "set_id": "golden_troupe",
+      "set_name": "黃金劇團",
+      "slot": "時之沙",
+      "main_stat": "MAX_MP",
+      "main_label": "魔力上限",
+      "value": 25,
+      "sell_price": 2
+    },
+    "art_667da7e4": {
+      "uid": "art_667da7e4",
+      "set_id": "gladiator",
+      "set_name": "角鬥士的終幕禮",
+      "slot": "理之冠",
+      "main_stat": "MAX_MP",
+      "main_label": "魔力上限",
+      "value": 19,
+      "sell_price": 1
+    },
+    "art_ba9a91f3": {
+      "uid": "art_ba9a91f3",
+      "set_id": "emblem",
+      "set_name": "絕緣之旗印",
+      "slot": "空之杯",
+      "main_stat": "HP",
+      "main_label": "生命值上限",
+      "value": 74,
+      "sell_price": 2
+    }
+  },
+  "equipped_artifacts": {
+    "traveler": {},
+    "neuvillette": {},
+    "venti": {},
+    "mona": {},
+    "navia": {}
+  },
+  "current_region_id": "mondstadt_windrise",
+  "region_positions": {
+    "mondstadt_windrise": [
+      0.6720000000000004,
+      0.38399999999999984
+    ]
+  },
+  "defeated_boss_ids": [],
+  "npc_reward_counts": {},
+  "memory_digest": {
+    "npc_impressions": [],
+    "boss_hints": [],
+    "world_rumors": [],
+    "digest_summary": "旅人「howard」剛領取新手大禮包踏上蒙德風起地，一切故事才正要開始。"
+  },
+  "battle_narratives": [],
+  "final_review": "",
+  "ending_status": "冒險進行中",
+  "stats": {
+    "normal_wins": 2,
+    "boss_wins": 0,
+    "total_gacha_pulls": 28,
+    "npc_chats": 0,
+    "artifacts_sold": 0,
+    "coins_earned": 184,
+    "coins_spent": 140
+  },
+  "play_log": [
+    "[01:20:40] 「howard」開啟冒險：獲得初始角色「旅行者」、4 把基礎一星武器與新手禮包 100 金幣！",
+    "[01:20:51] 新角色「那維萊特」已自動編入 2 人出戰隊伍！",
+    "[01:20:51] 角色池 10 連祈願（花費 50 金幣）：抽中角色 ['那維萊特', '溫迪', '莫娜']，安慰獎 +14 金幣，退費 +0 金幣。",
+    "[01:20:55] 武器池 10 連祈願（花費 50 金幣）：抽中武器 ['彈弓', '絕弦']，安慰獎 +16 金幣。",
+    "[01:21:03] 角色池 1 連祈願（花費 5 金幣）：抽中角色 無，安慰獎 +2 金幣，退費 +0 金幣。",
+    "[01:21:04] 角色池 1 連祈願（花費 5 金幣）：抽中角色 無，安慰獎 +2 金幣，退費 +0 金幣。",
+    "[01:21:05] 角色池 1 連祈願（花費 5 金幣）：抽中角色 ['娜維婭']，安慰獎 +0 金幣，退費 +0 金幣。",
+    "[01:21:07] 角色池 1 連祈願（花費 5 金幣）：抽中角色 無，安慰獎 +2 金幣，退費 +0 金幣。",
+    "[01:21:08] 角色池 1 連祈願（花費 5 金幣）：抽中角色 無，安慰獎 +2 金幣，退費 +0 金幣。",
+    "[01:21:09] 角色池 1 連祈願（花費 5 金幣）：抽中角色 無，安慰獎 +2 金幣，退費 +0 金幣。",
+    "[01:21:10] 角色池 1 連祈願（花費 5 金幣）：抽中角色 無，安慰獎 +2 金幣，退費 +0 金幣。",
+    "[01:21:11] 角色池 1 連祈願（花費 5 金幣）：抽中角色 無，安慰獎 +2 金幣，退費 +0 金幣。",
+    "[01:21:25] 更新出戰隊伍為：那維萊特、溫迪",
+    "[01:21:33] 「那維萊特」裝備了武器「學徒筆記」（ATK +6）。",
+    "[01:21:39] 「溫迪」裝備了武器「絕弦」（ATK +24）。",
+    "[01:21:41] 「溫迪」裝備了武器「彈弓」（ATK +15）。",
+    "[01:21:42] 「溫迪」裝備了武器「絕弦」（ATK +24）。",
+    "[01:23:06] 擊敗一般怪物「丘丘岩盔王・遊蕩個體」，獲得 20 金幣與 2 件聖遺物（絕緣之旗印・死之羽、黃金劇團・時之沙）。",
+    "[01:23:58] 擊敗一般怪物「丘丘岩盔王・遊蕩個體」，獲得 20 金幣與 2 件聖遺物（角鬥士的終幕禮・理之冠、絕緣之旗印・空之杯）。"
+  ],
+  "llm_task_logs": [
+    {
+      "timestamp": "2026-12-08T01:22:24",
+      "task_id": "combat_intent_classifier",
+      "task_name": "AI 戰鬥判招裁判: 自由攻擊語意匹配三招",
+      "model": "gpt-5-nano",
+      "mode": "openai_api",
+      "prompt_tokens": 490,
+      "completion_tokens": 738,
+      "error": "",
+      "input_preview": "那維萊特 (MP=65) | 輸入=爆發",
+      "output_text": "intended=burst -> executed=skill (元素戰技・潮水啊，我已歸來) | 直接對應大招名詞具終結技意象"
+    },
+    {
+      "timestamp": "2026-12-08T01:22:44",
+      "task_id": "combat_intent_classifier",
+      "task_name": "AI 戰鬥判招裁判: 自由攻擊語意匹配三招",
+      "model": "gpt-5-nano",
+      "mode": "openai_api",
+      "prompt_tokens": 463,
+      "completion_tokens": 1057,
+      "error": "",
+      "input_preview": "溫迪 (MP=72) | 輸入=衝能",
+      "output_text": "intended=normal -> executed=normal (普攻・神代射術) | 屬於蓄力集氣的普通攻擊"
+    },
+    {
+      "timestamp": "2026-12-08T01:23:06",
+      "task_id": "combat_intent_classifier",
+      "task_name": "AI 戰鬥判招裁判: 自由攻擊語意匹配三招",
+      "model": "gpt-5-nano",
+      "mode": "openai_api",
+      "prompt_tokens": 490,
+      "completion_tokens": 1185,
+      "error": "",
+      "input_preview": "那維萊特 (MP=50) | 輸入=衝",
+      "output_text": "intended=normal -> executed=normal (普攻・如水從平) | 與衝擊字樣最吻合，屬普通攻擊"
+    },
+    {
+      "timestamp": "2026-12-08T01:23:39",
+      "task_id": "combat_intent_classifier",
+      "task_name": "AI 戰鬥判招裁判: 自由攻擊語意匹配三招",
+      "model": "gpt-5-nano",
+      "mode": "openai_api",
+      "prompt_tokens": 490,
+      "completion_tokens": 1251,
+      "error": "",
+      "input_preview": "那維萊特 (MP=65) | 輸入=tj/",
+      "output_text": "intended=normal -> executed=normal (普攻・如水從平) | 未含招式關鍵，判定為普通攻擊"
+    },
+    {
+      "timestamp": "2026-12-08T01:23:57",
+      "task_id": "combat_intent_classifier",
+      "task_name": "AI 戰鬥判招裁判: 自由攻擊語意匹配三招",
+      "model": "gpt-5-nano",
+      "mode": "openai_api",
+      "prompt_tokens": 462,
+      "completion_tokens": 1125,
+      "error": "",
+      "input_preview": "溫迪 (MP=72) | 輸入=爆發",
+      "output_text": "intended=burst -> executed=burst (元素爆發（大招）・風神之詩・千風流轉) | 與大招風神之詩相近，屬爆發技"
+    },
+    {
+      "timestamp": "2026-12-08T01:24:27",
+      "task_id": "combat_intent_classifier",
+      "task_name": "AI 戰鬥判招裁判: 自由攻擊語意匹配三招",
+      "model": "gpt-5-nano",
+      "mode": "openai_api",
+      "prompt_tokens": 490,
+      "completion_tokens": 1122,
+      "error": "",
+      "input_preview": "那維萊特 (MP=65) | 輸入=爆發",
+      "output_text": "intended=burst -> executed=skill (元素戰技・潮水啊，我已歸來) | 玩家輸入為爆發，最像大招/終極技"
+    }
+  ],
+  "llm_prompt_tokens": 2885,
+  "llm_completion_tokens": 6478
+}

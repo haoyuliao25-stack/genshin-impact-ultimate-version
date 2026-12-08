@@ -1,0 +1,142 @@
+{
+  "normal_monsters": [
+    {
+      "id": "mon_hilichurl",
+      "name": "丘丘岩盔王・遊蕩個體",
+      "region_id": "mondstadt_windrise",
+      "element": "岩",
+      "hp": 210,
+      "atk": 22,
+      "coin_reward": 20,
+      "artifact_drops": 2,
+      "skill_name": "重岩衝撞",
+      "description": "在風起地草坡外圍巡邏的巨型丘丘人，揮舞厚實岩盾，是新手旅行者練手與刷聖遺物的最佳對象。"
+    },
+    {
+      "id": "mon_ruin_guard",
+      "name": "遺跡守衛・孤雲古機",
+      "region_id": "liyue_guyun",
+      "element": "物理",
+      "hp": 340,
+      "atk": 34,
+      "coin_reward": 20,
+      "artifact_drops": 2,
+      "skill_name": "飛彈齊射",
+      "description": "遺留於孤雲閣礁岩間的古代戰爭傀儡，裝甲厚重，會週期性發射導引飛彈。"
+    },
+    {
+      "id": "mon_kairagi",
+      "name": "海亂鬼・雷騰之刃",
+      "region_id": "inazuma_tenshukaku",
+      "element": "雷",
+      "hp": 460,
+      "atk": 44,
+      "coin_reward": 20,
+      "artifact_drops": 2,
+      "skill_name": "雷閃居合斬",
+      "description": "落草為寇的稻妻流浪武士，刀鋒纏繞雷光，擅長高爆發居合連擊。"
+    },
+    {
+      "id": "mon_eremite",
+      "name": "鍍金旅團・熾沙敘事人",
+      "region_id": "sumeru_avidya",
+      "element": "火",
+      "hp": 580,
+      "atk": 54,
+      "coin_reward": 20,
+      "artifact_drops": 2,
+      "skill_name": "魔鱗炎舞",
+      "description": "潛伏在須彌雨林邊境的傭兵精銳，能召喚沙海炎靈進行高溫夾擊。"
+    },
+    {
+      "id": "mon_mek",
+      "name": "殲滅特化型・發條機關",
+      "region_id": "fontaine_court",
+      "element": "水",
+      "hp": 720,
+      "atk": 64,
+      "coin_reward": 20,
+      "artifact_drops": 2,
+      "skill_name": "始基水壓砲",
+      "description": "楓丹科學院量產的重裝警備機關，核心蘊含高壓荒芒能量與水壓光束。"
+    }
+  ],
+  "bosses": [
+    {
+      "id": "boss_1",
+      "order": 1,
+      "name": "北風的王狼・安德留斯試煉",
+      "region_id": "mondstadt_windrise",
+      "element": "冰",
+      "weakness": "火 / 雷（融化、超導反應或高頻普攻破盾）",
+      "weakness_elements": ["火", "雷"],
+      "hp": 560,
+      "atk": 38,
+      "coin_reward": 20,
+      "recommended_power": "雙人隊伍 + 基本武器 + 數件聖遺物",
+      "drop_weapon_id": "wp_boss_1",
+      "skills": [
+        { "name": "凜風冰爪", "multiplier": 1.15 },
+        { "name": "北風寒潮奔襲", "multiplier": 1.45 }
+      ],
+      "lore": "守護蒙德西境的古老魔神殘靈，以凜冽冰霜檢驗旅人的決心與元素配合。"
+    },
+    {
+      "id": "boss_2",
+      "order": 2,
+      "name": "若陀龍王・岩脈甦醒",
+      "region_id": "liyue_guyun",
+      "element": "岩",
+      "weakness": "水 / 冰 / 草（多元素反應與高輸出突破岩殼）",
+      "weakness_elements": ["水", "冰", "草"],
+      "hp": 960,
+      "atk": 56,
+      "coin_reward": 20,
+      "recommended_power": "進階武器（3★以上）+ 成套 4 件聖遺物",
+      "drop_weapon_id": "wp_boss_2",
+      "skills": [
+        { "name": "地脈震裂", "multiplier": 1.2 },
+        { "name": "千岩崩落踏擊", "multiplier": 1.55 }
+      ],
+      "lore": "被封印於地底千年的古岩巨龍分身，每一次翻身都令孤雲閣地動山搖。"
+    },
+    {
+      "id": "boss_3",
+      "order": 3,
+      "name": "禍津御建鳴神命・影之試煉",
+      "region_id": "inazuma_tenshukaku",
+      "element": "雷",
+      "weakness": "火 / 草 / 冰（超載、激化與護盾減傷對抗高壓雷斬）",
+      "weakness_elements": ["火", "草", "冰"],
+      "hp": 1420,
+      "atk": 74,
+      "coin_reward": 20,
+      "recommended_power": "4★/5★武器 + 完整 4 件套裝 + 治療或護盾角色",
+      "drop_weapon_id": "wp_boss_3",
+      "skills": [
+        { "name": "惡曜雷斬", "multiplier": 1.25 },
+        { "name": "無想的一刀・斷滅", "multiplier": 1.65 }
+      ],
+      "lore": "象徵稻妻永恆武道極致的雷霆傀儡，一刀落下足以劈開雷暴雲層。"
+    },
+    {
+      "id": "boss_4",
+      "order": 4,
+      "name": "吞星之鯨・原始胎海終局",
+      "region_id": "fontaine_court",
+      "element": "水",
+      "weakness": "雷 / 草 / 火（感電、綻放、蒸發等高倍率元素反應連攜）",
+      "weakness_elements": ["雷", "草", "火"],
+      "hp": 2100,
+      "atk": 94,
+      "coin_reward": 20,
+      "recommended_power": "傳說/五星武器 + 兩名角色皆備 4 件聖遺物套裝",
+      "drop_weapon_id": "wp_boss_4",
+      "skills": [
+        { "name": "星海吞噬", "multiplier": 1.3 },
+        { "name": "原始胎海大潰決", "multiplier": 1.75 }
+      ],
+      "lore": "來自提瓦特世界之外、潛伏在楓丹深海裂隙的宇宙巨獸，最終的終末考驗。"
+    }
+  ]
+}

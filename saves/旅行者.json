@@ -1,0 +1,78 @@
+{
+  "version": 2,
+  "saved_at": "2026-12-08T17:19:21",
+  "player_name": "旅行者",
+  "coins": 100,
+  "infinite_coins": false,
+  "owned_characters": [
+    "traveler"
+  ],
+  "active_party": [
+    "traveler"
+  ],
+  "weapon_inventory": {
+    "wp_1220c4df": {
+      "uid": "wp_1220c4df",
+      "weapon_id": "wp_sword_1"
+    },
+    "wp_6bcdadb0": {
+      "uid": "wp_6bcdadb0",
+      "weapon_id": "wp_catalyst_1"
+    },
+    "wp_5e6d3572": {
+      "uid": "wp_5e6d3572",
+      "weapon_id": "wp_bow_1"
+    },
+    "wp_9b3a35a6": {
+      "uid": "wp_9b3a35a6",
+      "weapon_id": "wp_polearm_1"
+    }
+  },
+  "discovered_weapon_ids": [
+    "wp_sword_1",
+    "wp_catalyst_1",
+    "wp_bow_1",
+    "wp_polearm_1"
+  ],
+  "equipped_weapons": {
+    "traveler": "wp_1220c4df"
+  },
+  "artifact_inventory": {},
+  "equipped_artifacts": {
+    "traveler": {}
+  },
+  "current_region_id": "mondstadt_windrise",
+  "region_positions": {
+    "mondstadt_windrise": [
+      0.16,
+      0.72
+    ]
+  },
+  "character_vitals": {},
+  "defeated_boss_ids": [],
+  "npc_reward_counts": {},
+  "memory_digest": {
+    "npc_impressions": [],
+    "boss_hints": [],
+    "world_rumors": [],
+    "digest_summary": "旅人「旅行者」剛領取新手大禮包踏上蒙德風起地，一切故事才正要開始。"
+  },
+  "battle_narratives": [],
+  "final_review": "",
+  "ending_status": "冒險進行中",
+  "stats": {
+    "normal_wins": 0,
+    "boss_wins": 0,
+    "total_gacha_pulls": 0,
+    "npc_chats": 0,
+    "artifacts_sold": 0,
+    "coins_earned": 100,
+    "coins_spent": 0
+  },
+  "play_log": [
+    "[17:18:32] 「旅行者」開啟冒險：獲得初始角色「旅行者」、4 把基礎一星武器與新手禮包 100 金幣！"
+  ],
+  "llm_task_logs": [],
+  "llm_prompt_tokens": 0,
+  "llm_completion_tokens": 0
+}

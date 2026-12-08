@@ -1,0 +1,192 @@
+{
+  "starter_weapons": [
+    {
+      "id": "wp_sword_1",
+      "name": "無鋒劍",
+      "weapon_type": "單手劍",
+      "rarity": 2,
+      "atk_bonus": 8,
+      "source": "starter",
+      "description": "伴隨無數冒險者啟程的基礎鐵劍，雖無華麗銘文卻十分可靠。"
+    },
+    {
+      "id": "wp_catalyst_1",
+      "name": "學徒筆記",
+      "weapon_type": "法器",
+      "rarity": 2,
+      "atk_bonus": 8,
+      "source": "starter",
+      "description": "寫滿基礎元素導引公式的筆記本，適合初入提瓦特的法術修習者。"
+    },
+    {
+      "id": "wp_bow_1",
+      "name": "獵弓",
+      "weapon_type": "弓",
+      "rarity": 2,
+      "atk_bonus": 8,
+      "source": "starter",
+      "description": "蒙德獵人常用的輕便短弓，弦音清脆。"
+    },
+    {
+      "id": "wp_polearm_1",
+      "name": "新手長槍",
+      "weapon_type": "長槍",
+      "rarity": 2,
+      "atk_bonus": 8,
+      "source": "starter",
+      "description": "槍身筆直的基礎白蠟長槍，兼具距離與貫穿力。"
+    }
+  ],
+  "gacha_weapons": [
+    {
+      "id": "wp_sword_3",
+      "name": "黎明神劍",
+      "weapon_type": "單手劍",
+      "rarity": 3,
+      "atk_bonus": 16,
+      "source": "gacha",
+      "description": "曾經閃耀著晨曦光輝的三星寶劍，握柄處仍留有微溫。"
+    },
+    {
+      "id": "wp_catalyst_3",
+      "name": "討龍英傑譚",
+      "weapon_type": "法器",
+      "rarity": 3,
+      "atk_bonus": 16,
+      "source": "gacha",
+      "description": "記載著五位英雄屠龍壯舉的奇書，能激發同伴潛能。"
+    },
+    {
+      "id": "wp_bow_3",
+      "name": "彈弓",
+      "weapon_type": "弓",
+      "rarity": 3,
+      "atk_bonus": 16,
+      "source": "gacha",
+      "description": "看似樸實卻極具初速的奇巧短弓，近距離威力驚人。"
+    },
+    {
+      "id": "wp_polearm_3",
+      "name": "白纓槍",
+      "weapon_type": "長槍",
+      "rarity": 3,
+      "atk_bonus": 16,
+      "source": "gacha",
+      "description": "千岩軍制式精鋼長槍，槍纓潔白如雪，攻勢俐落。"
+    },
+    {
+      "id": "wp_sword_4",
+      "name": "西風劍",
+      "weapon_type": "單手劍",
+      "rarity": 4,
+      "atk_bonus": 26,
+      "source": "gacha",
+      "description": "西風騎士團的制式儀式長劍，能輕易導引流風之力。"
+    },
+    {
+      "id": "wp_catalyst_4",
+      "name": "流浪樂章",
+      "weapon_type": "法器",
+      "rarity": 4,
+      "atk_bonus": 26,
+      "source": "gacha",
+      "description": "記錄著失落樂團曲譜的厚重手冊，奏響時迸發元素共鳴。"
+    },
+    {
+      "id": "wp_bow_4",
+      "name": "絕弦",
+      "weapon_type": "弓",
+      "rarity": 4,
+      "atk_bonus": 26,
+      "source": "gacha",
+      "description": "曾作為豎琴演奏的戰弓，撥動時元素之力如樂浪湧出。"
+    },
+    {
+      "id": "wp_polearm_4",
+      "name": "匣裡滅辰",
+      "weapon_type": "長槍",
+      "rarity": 4,
+      "atk_bonus": 26,
+      "source": "gacha",
+      "description": "纏繞赤龍紋飾的古槍，在水與火的戰場上鋒芒畢露。"
+    },
+    {
+      "id": "wp_sword_5",
+      "name": "霧切之回光",
+      "weapon_type": "單手劍",
+      "rarity": 5,
+      "atk_bonus": 38,
+      "source": "gacha",
+      "description": "閃耀著紫電寒芒的稻妻太刀，劍鋒所指即為雷霆歸處。"
+    },
+    {
+      "id": "wp_catalyst_5",
+      "name": "千夜浮夢",
+      "weapon_type": "法器",
+      "rarity": 5,
+      "atk_bonus": 38,
+      "source": "gacha",
+      "description": "映照須彌千夜夢境的翡翠神燈，蘊含深不可測的智慧魔力。"
+    },
+    {
+      "id": "wp_bow_5",
+      "name": "若水",
+      "weapon_type": "弓",
+      "rarity": 5,
+      "atk_bonus": 38,
+      "source": "gacha",
+      "description": "色澤隨光影變幻的幽藍長弓，射出之箭如深淵急流般無影無蹤。"
+    },
+    {
+      "id": "wp_polearm_5",
+      "name": "護摩之杖",
+      "weapon_type": "長槍",
+      "rarity": 5,
+      "atk_bonus": 38,
+      "source": "gacha",
+      "description": "於熾烈古儀中淨化陰翳的朱紅長杖，愈戰愈勇。"
+    }
+  ],
+  "boss_weapons": [
+    {
+      "id": "wp_boss_1",
+      "name": "蒼風終章・天空之刃",
+      "weapon_type": "單手劍",
+      "rarity": 5,
+      "atk_bonus": 44,
+      "source": "boss_drop",
+      "boss_id": "boss_1",
+      "description": "【魔王傳說武裝】破除北風與高塔殘影后凝聚的蒼翠神劍，劍鳴如自由長風。"
+    },
+    {
+      "id": "wp_boss_2",
+      "name": "磐岩鎮魂・貫虹之槊",
+      "weapon_type": "長槍",
+      "rarity": 5,
+      "atk_bonus": 54,
+      "source": "boss_drop",
+      "boss_id": "boss_2",
+      "description": "【魔王傳說武裝】鎮壓孤雲閣古龍脈後鍛成的金石長槍，一擊可裂山岳。"
+    },
+    {
+      "id": "wp_boss_3",
+      "name": "鳴神御幣・神樂之真意",
+      "weapon_type": "法器",
+      "rarity": 5,
+      "atk_bonus": 64,
+      "source": "boss_drop",
+      "boss_id": "boss_3",
+      "description": "【魔王傳說武裝】歷經一心淨土雷劫的御神神樂鈴，引動紫電與元素共振。"
+    },
+    {
+      "id": "wp_boss_4",
+      "name": "原海終焉・太初星弦",
+      "weapon_type": "弓",
+      "rarity": 5,
+      "atk_bonus": 76,
+      "source": "boss_drop",
+      "boss_id": "boss_4",
+      "description": "【魔王傳說武裝】擊潰吞星之鯨後於原初之海淬鍊的終極星弓，弓弦貫穿星辰與深淵。"
+    }
+  ]
+}

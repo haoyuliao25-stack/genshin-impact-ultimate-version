@@ -1,0 +1,120 @@
+{
+  "version": 2,
+  "saved_at": "2026-12-08T14:46:19",
+  "player_name": "李晉",
+  "coins": 32,
+  "owned_characters": [
+    "traveler",
+    "barbara",
+    "noelle",
+    "hutao",
+    "cyno"
+  ],
+  "active_party": [
+    "hutao",
+    "cyno"
+  ],
+  "weapon_inventory": {
+    "wp_33aef2a7": {
+      "uid": "wp_33aef2a7",
+      "weapon_id": "wp_sword_1"
+    },
+    "wp_8c77fb7d": {
+      "uid": "wp_8c77fb7d",
+      "weapon_id": "wp_catalyst_1"
+    },
+    "wp_6a99d580": {
+      "uid": "wp_6a99d580",
+      "weapon_id": "wp_bow_1"
+    },
+    "wp_f506acae": {
+      "uid": "wp_f506acae",
+      "weapon_id": "wp_polearm_1"
+    }
+  },
+  "discovered_weapon_ids": [
+    "wp_sword_1",
+    "wp_catalyst_1",
+    "wp_bow_1",
+    "wp_polearm_1"
+  ],
+  "equipped_weapons": {
+    "traveler": "wp_33aef2a7",
+    "hutao": "wp_f506acae"
+  },
+  "artifact_inventory": {},
+  "equipped_artifacts": {
+    "traveler": {},
+    "barbara": {},
+    "noelle": {},
+    "hutao": {},
+    "cyno": {}
+  },
+  "current_region_id": "mondstadt_windrise",
+  "region_positions": {
+    "mondstadt_windrise": [
+      0.16,
+      0.72
+    ],
+    "liyue_guyun": [
+      0.14,
+      0.65
+    ],
+    "inazuma_tenshukaku": [
+      0.15,
+      0.72
+    ],
+    "sumeru_avidya": [
+      0.16,
+      0.66
+    ],
+    "fontaine_court": [
+      0.15,
+      0.68
+    ]
+  },
+  "character_vitals": {},
+  "defeated_boss_ids": [],
+  "npc_reward_counts": {},
+  "memory_digest": {
+    "npc_impressions": [],
+    "boss_hints": [],
+    "world_rumors": [],
+    "digest_summary": "旅人「李晉」剛領取新手大禮包踏上蒙德風起地，一切故事才正要開始。"
+  },
+  "battle_narratives": [],
+  "final_review": "",
+  "ending_status": "冒險進行中",
+  "stats": {
+    "normal_wins": 0,
+    "boss_wins": 0,
+    "total_gacha_pulls": 20,
+    "npc_chats": 0,
+    "artifacts_sold": 0,
+    "coins_earned": 132,
+    "coins_spent": 100
+  },
+  "play_log": [
+    "[14:34:52] 「李晉」開啟冒險：獲得初始角色「旅行者」、4 把基礎一星武器與新手禮包 100 金幣！",
+    "[14:35:08] 切換區域地圖至「璃月・孤雲閣」。",
+    "[14:35:13] 切換區域地圖至「稻妻・天守閣」。",
+    "[14:35:19] 切換區域地圖至「須彌・護世森雨林」。",
+    "[14:35:24] 切換區域地圖至「楓丹・楓丹廷深域」。",
+    "[14:35:37] 進度已儲存至存檔「李晉.json」。",
+    "[14:40:21] 讀取存檔成功，歡迎「李晉」回到提瓦特！",
+    "[14:40:31] 切換區域地圖至「蒙德・風起地」。",
+    "[14:40:34] 切換區域地圖至「璃月・孤雲閣」。",
+    "[14:40:38] 切換區域地圖至「稻妻・天守閣」。",
+    "[14:40:43] 切換區域地圖至「須彌・護世森雨林」。",
+    "[14:40:46] 切換區域地圖至「稻妻・天守閣」。",
+    "[14:40:52] 切換區域地圖至「蒙德・風起地」。",
+    "[14:41:18] 新角色「芭芭拉」已自動編入 2 人出戰隊伍！",
+    "[14:41:18] 角色池 10 連祈願（花費 50 金幣）：抽中角色 ['芭芭拉']，安慰獎 +18 金幣，退費 +0 金幣。",
+    "[14:41:26] 角色池 10 連祈願（花費 50 金幣）：抽中角色 ['諾艾爾', '胡桃', '賽諾']，安慰獎 +14 金幣，退費 +0 金幣。",
+    "[14:41:52] 更新出戰隊伍為：胡桃、賽諾",
+    "[14:42:08] 「胡桃」裝備了武器「新手長槍」（ATK +6）。"
+  ],
+  "llm_task_logs": [],
+  "llm_prompt_tokens": 0,
+  "llm_completion_tokens": 0
+}
